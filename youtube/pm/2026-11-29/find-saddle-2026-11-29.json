@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29",
+  "word": "SADDLE",
+  "file": "find-saddle-2026-11-29.mp4",
+  "bytes": 375394,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is SADDLE. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word SADDLE hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "saddle"
+  ],
+  "grid": [
+    "IUIPZYLJGP",
+    "TONAUQDEJW",
+    "KENOYTBKJI",
+    "BYLXGJTJWR",
+    "UIGDKJMKRO",
+    "RNDVDQVCWW",
+    "KVSXUAZLBT",
+    "GNDXRHSIID",
+    "VXPPCERDTH",
+    "LOTQXQBNKG"
+  ],
+  "answer_cells": [
+    [
+      7,
+      6
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
