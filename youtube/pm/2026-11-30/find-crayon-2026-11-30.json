@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-30",
+  "word": "CRAYON",
+  "file": "find-crayon-2026-11-30.mp4",
+  "bytes": 372232,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is CRAYON. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word CRAYON hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "crayon"
+  ],
+  "grid": [
+    "RMPMAMUOAV",
+    "EBEVBKAQPL",
+    "CMPYHHCBRI",
+    "QGOOVFRZAT",
+    "ICATBWABLG",
+    "XQNITEYDHS",
+    "GPLSUTOQSN",
+    "IPZMIJNHNN",
+    "RNQXTORBRA",
+    "VHVRIIRMBU"
+  ],
+  "answer_cells": [
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      6
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
