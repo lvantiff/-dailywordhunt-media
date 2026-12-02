@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-02",
+  "word": "BLANKET",
+  "file": "find-blanket-2026-12-02.mp4",
+  "bytes": 344763,
+  "variable": "grid8",
+  "title": "Can You Find BLANKET in 10 Seconds? 🔍 #shorts",
+  "description": "Can you spot the word BLANKET hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "blanket"
+  ],
+  "grid": [
+    "ZKUBRZXE",
+    "XTBLZRAS",
+    "IUAACIDB",
+    "GNANWQER",
+    "EYPKQQLQ",
+    "OQJELSON",
+    "ATKTEALQ",
+    "TLAWBFYQ"
+  ],
+  "answer_cells": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "grid_size": 8,
+  "verified_single_occurrence": true
+}
