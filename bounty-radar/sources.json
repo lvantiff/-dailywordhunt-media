@@ -389,7 +389,8 @@
     "react/metro",
     "react/yoga",
     "osero-io/kit",
-    "aeyakovenko/percolator"
+    "aeyakovenko/percolator",
+    "Colorado-Compute/colorado-compute-website"
   ],
   "excluded_owners": [
     "UnsafeLabs",
