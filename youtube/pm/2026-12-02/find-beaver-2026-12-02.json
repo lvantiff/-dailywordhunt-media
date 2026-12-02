@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-02",
+  "word": "BEAVER",
+  "file": "find-beaver-2026-12-02.mp4",
+  "bytes": 370618,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is BEAVER. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word BEAVER hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "beaver"
+  ],
+  "grid": [
+    "BTTMQSMCDE",
+    "GPRWDXTNVF",
+    "PIXRRRHSRM",
+    "TPYMZQTHEE",
+    "BQYAJNPPVR",
+    "KBYTHGRUAH",
+    "LHGQMLPTET",
+    "HKQUEZOYBH",
+    "RRYUPRTNGL",
+    "NFYGNKJDSB"
+  ],
+  "answer_cells": [
+    [
+      7,
+      8
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
