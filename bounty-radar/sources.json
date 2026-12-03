@@ -390,7 +390,13 @@
     "react/yoga",
     "osero-io/kit",
     "aeyakovenko/percolator",
-    "Colorado-Compute/colorado-compute-website"
+    "Colorado-Compute/colorado-compute-website",
+    "zhangjiayang6835-cyber/ai-research",
+    "Syncleus/Ferma",
+    "sybil-solutions/local-ai-registry",
+    "Circadian-agent/agent-collective",
+    "me-fake-you/clearsheet-offers",
+    "ariahendrawan-sudo/project-a"
   ],
   "excluded_owners": [
     "UnsafeLabs",
