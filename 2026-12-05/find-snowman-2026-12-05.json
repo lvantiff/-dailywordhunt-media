@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-05",
+  "word": "SNOWMAN",
+  "file": "find-snowman-2026-12-05.mp4",
+  "bytes": 350481,
+  "variable": "grid8",
+  "title": "Can You Find SNOWMAN in 10 Seconds? 🔍 #shorts",
+  "description": "Can you spot the word SNOWMAN hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "snowman"
+  ],
+  "grid": [
+    "NAMWONST",
+    "IJCQWVIE",
+    "FQVODTUF",
+    "DRNFMHTA",
+    "FRSSJZSZ",
+    "HNQZEYRP",
+    "GFQHMRTW",
+    "KFIIYJJR"
+  ],
+  "answer_cells": [
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "grid_size": 8,
+  "verified_single_occurrence": true
+}
