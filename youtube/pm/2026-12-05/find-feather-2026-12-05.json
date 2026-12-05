@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-05",
+  "word": "FEATHER",
+  "file": "find-feather-2026-12-05.mp4",
+  "bytes": 369510,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is FEATHER. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word FEATHER hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "feather"
+  ],
+  "grid": [
+    "QFMBAQHIJM",
+    "IELCRESARD",
+    "BIDUEGMJQN",
+    "LSJUHTDOYI",
+    "GJUYTLOOHS",
+    "GIJCAIQDYM",
+    "GYZMEEDSPB",
+    "OPUJFYCXWN",
+    "QQGWXETORD",
+    "MDKUKCXUOY"
+  ],
+  "answer_cells": [
+    [
+      7,
+      4
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      1,
+      4
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
