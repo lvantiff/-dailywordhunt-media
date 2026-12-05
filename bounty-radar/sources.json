@@ -396,7 +396,9 @@
     "sybil-solutions/local-ai-registry",
     "Circadian-agent/agent-collective",
     "me-fake-you/clearsheet-offers",
-    "ariahendrawan-sudo/project-a"
+    "ariahendrawan-sudo/project-a",
+    "Gero-Labs/gerowallet",
+    "monocle-network/website"
   ],
   "excluded_owners": [
     "UnsafeLabs",
