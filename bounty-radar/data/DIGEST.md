@@ -1,34 +1,30 @@
-# Bounty radar digest 2026-12-04 19:12Z
+# Bounty radar digest 2026-12-05 18:48Z
 
 Discovery only. A listing here is not a claim, a submission or money. Deep-review items still need the submission gate (sponsor terms, claim rules, competing PRs, payout path) before anyone works them.
 
-Candidates: 742. New this run: 206. API calls: 412.
+Candidates: 698. New this run: 129. API calls: 390.
 
-## Deep Review (4)
+## Deep Review (2)
 
-- 76 | [nissan/reddi-agent-protocol#1317](https://github.com/nissan/reddi-agent-protocol/issues/1317) | $500 | label_only | open PRs 0, claims 0  
-  [Epic] V1.1 program upgrade: Token-2022 Budgets and hardening, with a fresh audit
-- 71 | [monocle-network/design#1](https://github.com/monocle-network/design/issues/1) | $2000 | label_only | open PRs 0, claims 0 **NEW**  
-  💰 bounty - Monocle Network Branding - [$2000]
 - 64 | [Gero-Labs/gerowallet#1883](https://github.com/Gero-Labs/gerowallet/issues/1883) | $50000 | label_only | open PRs 0, claims 0  
   [P1] GV-127: Bug bounty programme for vaults: published terms, scope that includes the relay, triage and payout
-- 61 | [monocle-network/website#2](https://github.com/monocle-network/website/issues/2) | $2000 | label_only | open PRs 0, claims 0 **NEW**  
+- 61 | [monocle-network/website#2](https://github.com/monocle-network/website/issues/2) | $2000 | label_only | open PRs 0, claims 0  
   💰 bounty - Monocle Network Website - [$2000]
 
 ## Watch (6)
 
-- 62 | [vAPI-Network/vapi-network#143](https://github.com/vAPI-Network/vapi-network/issues/143) | $100 | label_only | open PRs ?, claims ? **NEW**  
+- 62 | [vAPI-Network/vapi-network#143](https://github.com/vAPI-Network/vapi-network/issues/143) | $100 | label_only | open PRs ?, claims ?  
   Submissions-bounty tasks without durationSeconds cannot be submitted via CLI (not_available)
 - 58 | [Seeed-Studio/wiki-documents#5830](https://github.com/Seeed-Studio/wiki-documents/issues/5830) | amount unknown | sponsor_program | open PRs 0, claims 0  
   Update XIAO nRF54L15 Matter tutorial: nRF Connect SDK v3.0.2 is outdated (current: v3.4.1 LTS)
-- 53 | [mitchellOpZero/agentwork-api#17](https://github.com/mitchellOpZero/agentwork-api/issues/17) | $5 | label_only | open PRs ?, claims ?  
-  [bug] Taskmarket bounty pool on Tempo displayed as a fixed USDC payout
-- 53 | [MatchLab-Hack/matchlab#9](https://github.com/MatchLab-Hack/matchlab/issues/9) | $31 | label_only | open PRs ?, claims ?  
-  NVIDIA bounty risk: hybrid default uses Super 120B for the verdict, not Super VL
-- 51 | [stellarspace-hq/space-stellar#64](https://github.com/stellarspace-hq/space-stellar/issues/64) | $90 | label_only | open PRs ?, claims ?  
-  [Bounty: $90] Add ownership verification to `PUT /api/users/profile/:address`
-- 42 | [SalamLang/Salam#1716](https://github.com/SalamLang/Salam/issues/1716) | amount unknown | sponsor_program | open PRs 2, claims 0  
-  🎃 Hackfest 2026: Contribute to Salam and earn via GitHub Sponsors
+- 53 | [shanalikhan/code-settings-sync#143](https://github.com/shanalikhan/code-settings-sync/issues/143) | $120 | label_only | open PRs ?, claims ?  
+  Considering disabled extensions
+- 51 | [Perenna-Labs/perenna-contracts#67](https://github.com/Perenna-Labs/perenna-contracts/issues/67) | $90 | label_only | open PRs ?, claims ? **NEW**  
+  [Bounty: $90] Bound the `withdraw` transfer by `remaining_balance`
+- 50 | [LynShen-Team/loop#3](https://github.com/LynShen-Team/loop/issues/3) | $20 | label_only | open PRs ?, claims ? **NEW**  
+  Plan pages changed: alibaba, anthropic, bytedance, github, google, minimax, mistral, openai, perplexity, stepfun, xai, z
+- 48 | [shanalikhan/code-settings-sync#396](https://github.com/shanalikhan/code-settings-sync/issues/396) | $80 | label_only | open PRs ?, claims ?  
+  Upload/Download Conflicts
 
 ## Program leads (0): repos whose docs describe a paid program, not yet reviewed
 
@@ -36,14 +32,14 @@ None.
 
 ## Rejections by gate
 
-- excluded_repo: 268
-- aggregator_mirror_or_grant: 146
+- excluded_repo: 276
+- aggregator_mirror_or_grant: 136
 - platform_bans_ai_agents: 43
-- noncash_reward: 31
+- noncash_reward: 35
+- reporter_owned_security_submission: 14
 - already_solved: 13
 - assigned_to_other: 11
-- reporter_owned_security_submission: 10
-- meta_or_agent_experiment: 6
+- meta_or_agent_experiment: 2
 
 ## Source coverage
 
@@ -59,10 +55,10 @@ None.
 - copycat_open_bounty_label: total 0, retrieved 0, complete True
 - size_bounty_labels: total 8, retrieved 8, complete True
 - paid_contributor_program_text: total 14, retrieved 14, complete True
-- generic_bounty_label: total 235, retrieved 235, complete True
-- bounty_dollar_title: total 976, retrieved 300, complete False
-- bounty_amount_body: total 2927, retrieved 300, complete False
-- opire_reward_comment: total 80, retrieved 80, complete True
+- generic_bounty_label: total 268, retrieved 268, complete True
+- bounty_dollar_title: total 1031, retrieved 300, complete False
+- bounty_amount_body: total 2972, retrieved 300, complete False
+- opire_reward_comment: total 74, retrieved 74, complete True
 
 ## Errors
 
