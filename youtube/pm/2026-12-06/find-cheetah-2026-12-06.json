@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-06",
+  "word": "CHEETAH",
+  "file": "find-cheetah-2026-12-06.mp4",
+  "bytes": 373509,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is CHEETAH. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word CHEETAH hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "cheetah"
+  ],
+  "grid": [
+    "UVFUATRGTU",
+    "UUCEHGQLUL",
+    "NJBLYCPDHE",
+    "WCQBRJKARN",
+    "DTSETOTCVO",
+    "JDHCQEVGAR",
+    "KWIFENCUUI",
+    "BGEHJZJCZY",
+    "ZPCQUCTOYN",
+    "AJSYADSMLH"
+  ],
+  "answer_cells": [
+    [
+      8,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
