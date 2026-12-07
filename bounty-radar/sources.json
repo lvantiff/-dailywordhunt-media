@@ -398,7 +398,12 @@
     "me-fake-you/clearsheet-offers",
     "ariahendrawan-sudo/project-a",
     "Gero-Labs/gerowallet",
-    "monocle-network/website"
+    "monocle-network/website",
+    "eliza-research/thenetwork",
+    "aibtcdev/aibtc-mcp-server",
+    "siccfo/sic-escrow",
+    "Perenna-Labs/perenna-contracts",
+    "supergoodhackathon2026/Hackathon-project"
   ],
   "excluded_owners": [
     "UnsafeLabs",
