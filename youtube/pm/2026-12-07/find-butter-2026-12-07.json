@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-07",
+  "word": "BUTTER",
+  "file": "find-butter-2026-12-07.mp4",
+  "bytes": 368747,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is BUTTER. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word BUTTER hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "butter"
+  ],
+  "grid": [
+    "VLMAZFPFBM",
+    "WAKBMXPEUL",
+    "SYYCJPQCTL",
+    "YLWRQZVSTR",
+    "VGAVMOYIEE",
+    "MTTMZZQHRZ",
+    "QAFLINVQQN",
+    "FPWEIREETL",
+    "KFRSAZYWHY",
+    "HGVMAHMPOP"
+  ],
+  "answer_cells": [
+    [
+      0,
+      8
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      8
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
