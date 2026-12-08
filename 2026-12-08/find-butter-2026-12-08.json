@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-08",
+  "word": "BUTTER",
+  "file": "find-butter-2026-12-08.mp4",
+  "bytes": 339711,
+  "variable": "grid8",
+  "title": "Can You Find BUTTER in 10 Seconds? 🔍 #shorts",
+  "description": "Can you spot the word BUTTER hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "butter"
+  ],
+  "grid": [
+    "XODDMYQT",
+    "RKVBQRCP",
+    "CCPHKHIQ",
+    "SXYUAJCT",
+    "SSRETTUB",
+    "TZNIQNYZ",
+    "BXHXJJOV",
+    "NKKDUIJV"
+  ],
+  "answer_cells": [
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "grid_size": 8,
+  "verified_single_occurrence": true
+}
