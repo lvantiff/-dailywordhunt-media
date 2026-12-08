@@ -403,7 +403,9 @@
     "aibtcdev/aibtc-mcp-server",
     "siccfo/sic-escrow",
     "Perenna-Labs/perenna-contracts",
-    "supergoodhackathon2026/Hackathon-project"
+    "supergoodhackathon2026/Hackathon-project",
+    "L50E02O/ContribuccionesAutomatizadas",
+    "rush2347-gif/agent-webhook-inbox"
   ],
   "excluded_owners": [
     "UnsafeLabs",
