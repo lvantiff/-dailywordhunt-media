@@ -1,159 +1,6 @@
 {
- "generated_at": "2026-12-10T00:29:49Z",
+ "generated_at": "2026-12-10T00:57:36Z",
  "candidates": [
-  {
-   "key": "caiotheodoro/titer#3",
-   "url": "https://github.com/caiotheodoro/titer/issues/3",
-   "repo": "caiotheodoro/titer",
-   "number": 3,
-   "title": "Stakes in dollars: name the reader who trusts an endpoint's \"yes, this person is an expert\", and price a wrong yes and a wrong no per 1,000 checks (c1 +10)",
-   "labels": [],
-   "state": "open",
-   "created_at": "2026-12-09T12:28:30Z",
-   "updated_at": "2026-12-09T12:50:37Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": 15000.0,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "repo_archived": false,
-   "repo_stars": 3,
-   "repo_language": "Python",
-   "repo_pushed_at": "2026-12-08T12:43:00Z",
-   "repo_created_at": "2026-09-03T00:50:18Z",
-   "open_prs": 0,
-   "merged_prs": 0,
-   "closed_prs": 0,
-   "claim_comments": 0,
-   "maintainer_comments": 0,
-   "other_comments": 0,
-   "ai_policy": {
-    "banned": false
-   },
-   "enriched": true,
-   "score": 76,
-   "verdict": "deep_review",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:15000.0+20",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+7"
-   ]
-  },
-  {
-   "key": "FinesseStudioLab/Trivela#1702",
-   "url": "https://github.com/FinesseStudioLab/Trivela/issues/1702",
-   "repo": "FinesseStudioLab/Trivela",
-   "number": 1702,
-   "title": "Bug bounty reward confirmation",
-   "labels": [],
-   "state": "open",
-   "created_at": "2026-12-09T20:21:10Z",
-   "updated_at": "2026-12-09T20:35:58Z",
-   "assignees": [],
-   "comments": 2,
-   "amount_usd": 5000.0,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_dollar_title",
-   "sources": [
-    "bounty_amount_body",
-    "bounty_dollar_title"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "repo_archived": false,
-   "repo_stars": 3,
-   "repo_language": "JavaScript",
-   "repo_pushed_at": "2026-12-07T10:06:57Z",
-   "repo_created_at": "2026-03-15T22:21:18Z",
-   "open_prs": 0,
-   "merged_prs": 0,
-   "closed_prs": 0,
-   "claim_comments": 0,
-   "maintainer_comments": 0,
-   "other_comments": 2,
-   "ai_policy": {
-    "banned": false
-   },
-   "enriched": true,
-   "score": 64,
-   "verdict": "deep_review",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:5000.0+20",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+7",
-    "maintainer_silent-12"
-   ]
-  },
-  {
-   "key": "Flame119052/tess#51",
-   "url": "https://github.com/Flame119052/tess/issues/51",
-   "repo": "Flame119052/tess",
-   "number": 51,
-   "title": "Build a bug-bounty harness: OpenCode + Burp MCP + browser MCP + endpoint checklist",
-   "labels": [
-    "area:bounty",
-    "kind:idea",
-    "status:inbox",
-    "priority:high"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T13:20:36Z",
-   "updated_at": "2026-12-09T13:30:51Z",
-   "assignees": [],
-   "comments": 1,
-   "amount_usd": 750.0,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_dollar_title",
-   "sources": [
-    "bounty_amount_body",
-    "bounty_dollar_title"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "repo_archived": false,
-   "repo_stars": 0,
-   "repo_language": "TypeScript",
-   "repo_pushed_at": "2026-12-09T16:31:55Z",
-   "repo_created_at": "2026-11-26T12:01:40Z",
-   "open_prs": 0,
-   "merged_prs": 0,
-   "closed_prs": 0,
-   "claim_comments": 0,
-   "maintainer_comments": 0,
-   "other_comments": 1,
-   "ai_policy": {
-    "banned": false
-   },
-   "enriched": true,
-   "score": 61,
-   "verdict": "deep_review",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:750.0+20",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+7",
-    "low_trust_new_repo-15"
-   ]
-  },
   {
    "key": "Seeed-Studio/wiki-documents#5830",
    "url": "https://github.com/Seeed-Studio/wiki-documents/issues/5830",
@@ -201,57 +48,6 @@
     "eligibility:open+6",
     "fit+10",
     "maintainer_silent-12"
-   ]
-  },
-  {
-   "key": "post-quantum-reserve/core#64",
-   "url": "https://github.com/post-quantum-reserve/core/issues/64",
-   "repo": "post-quantum-reserve/core",
-   "number": 64,
-   "title": "[Draft / RFC-004 Review] Model B+: Zero-Block-0, Zero-Founder Streamed Work Pool (<=2.5%) + >=97.5% PoW & Slow-Start Launch",
-   "labels": [
-    "rfc"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T15:55:02Z",
-   "updated_at": "2026-12-09T15:55:02Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": 4810.0,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "repo_archived": false,
-   "repo_stars": 0,
-   "repo_language": "Rust",
-   "repo_pushed_at": "2026-12-09T16:05:05Z",
-   "repo_created_at": "2026-12-09T01:29:56Z",
-   "open_prs": 0,
-   "merged_prs": 0,
-   "closed_prs": 0,
-   "claim_comments": 0,
-   "maintainer_comments": 0,
-   "other_comments": 0,
-   "ai_policy": {
-    "banned": false
-   },
-   "enriched": true,
-   "score": 56,
-   "verdict": "watch",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:4810.0+20",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+2",
-    "low_trust_new_repo-15"
    ]
   },
   {
@@ -341,40 +137,6 @@
    ]
   },
   {
-   "key": "caiotheodoro/titer#9",
-   "url": "https://github.com/caiotheodoro/titer/issues/9",
-   "repo": "caiotheodoro/titer",
-   "number": 9,
-   "title": "Docs that cannot drift: bind every README number to an artifact field, generate the stale counts, index the decision log, and correct the red-team headers that disagree with their bodies (c8 +12, c5 +5)",
-   "labels": [],
-   "state": "open",
-   "created_at": "2026-12-09T12:28:40Z",
-   "updated_at": "2026-12-09T12:50:25Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": 9.8,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 53,
-   "verdict": "watch",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:9.8+4",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0"
-   ]
-  },
-  {
    "key": "MatchLab-Hack/matchlab#9",
    "url": "https://github.com/MatchLab-Hack/matchlab/issues/9",
    "repo": "MatchLab-Hack/matchlab",
@@ -392,7 +154,6 @@
    "eligibility": "open",
    "program": "bounty_dollar_title",
    "sources": [
-    "bounty_amount_body",
     "bounty_dollar_title"
    ],
    "banned_platform": false,
@@ -410,6 +171,286 @@
    ]
   },
   {
+   "key": "fitzss/gitbills#10",
+   "url": "https://github.com/fitzss/gitbills/issues/10",
+   "repo": "fitzss/gitbills",
+   "number": 10,
+   "title": "[gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits)",
+   "labels": [
+    "help wanted",
+    "good first issue",
+    "bounty",
+    "gitbills-microtask"
+   ],
+   "state": "open",
+   "created_at": "2026-12-10T00:55:07Z",
+   "updated_at": "2026-12-10T00:55:07Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "generic_bounty_label",
+   "sources": [
+    "generic_bounty_label"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:0+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "fitzss/gitbills#9",
+   "url": "https://github.com/fitzss/gitbills/issues/9",
+   "repo": "fitzss/gitbills",
+   "number": 9,
+   "title": "[gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits)",
+   "labels": [
+    "help wanted",
+    "good first issue",
+    "bounty",
+    "gitbills-microtask"
+   ],
+   "state": "open",
+   "created_at": "2026-12-10T00:55:06Z",
+   "updated_at": "2026-12-10T00:55:06Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "generic_bounty_label",
+   "sources": [
+    "generic_bounty_label"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:0+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "fitzss/gitbills#8",
+   "url": "https://github.com/fitzss/gitbills/issues/8",
+   "repo": "fitzss/gitbills",
+   "number": 8,
+   "title": "[gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits)",
+   "labels": [
+    "help wanted",
+    "good first issue",
+    "bounty",
+    "gitbills-microtask"
+   ],
+   "state": "open",
+   "created_at": "2026-12-10T00:55:05Z",
+   "updated_at": "2026-12-10T00:55:05Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "generic_bounty_label",
+   "sources": [
+    "generic_bounty_label"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:0+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "fitzss/gitbills#7",
+   "url": "https://github.com/fitzss/gitbills/issues/7",
+   "repo": "fitzss/gitbills",
+   "number": 7,
+   "title": "[gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits)",
+   "labels": [
+    "help wanted",
+    "good first issue",
+    "bounty",
+    "gitbills-microtask"
+   ],
+   "state": "open",
+   "created_at": "2026-12-10T00:55:03Z",
+   "updated_at": "2026-12-10T00:55:03Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "generic_bounty_label",
+   "sources": [
+    "generic_bounty_label"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:0+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "fitzss/gitbills#6",
+   "url": "https://github.com/fitzss/gitbills/issues/6",
+   "repo": "fitzss/gitbills",
+   "number": 6,
+   "title": "[gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits)",
+   "labels": [
+    "help wanted",
+    "good first issue",
+    "bounty",
+    "gitbills-microtask"
+   ],
+   "state": "open",
+   "created_at": "2026-12-10T00:55:02Z",
+   "updated_at": "2026-12-10T00:55:02Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "generic_bounty_label",
+   "sources": [
+    "generic_bounty_label"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:0+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "hanzoai/research#7",
+   "url": "https://github.com/hanzoai/research/issues/7",
+   "repo": "hanzoai/research",
+   "number": 7,
+   "title": "Community bounty: Continual learning and test-time adaptation evaluation",
+   "labels": [
+    "help wanted",
+    "bounty"
+   ],
+   "state": "open",
+   "created_at": "2026-12-08T08:27:58Z",
+   "updated_at": "2026-12-10T00:43:23Z",
+   "assignees": [],
+   "comments": 5,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "generic_bounty_label",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title",
+    "generic_bounty_label"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:1+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "hanzoai/research#6",
+   "url": "https://github.com/hanzoai/research/issues/6",
+   "repo": "hanzoai/research",
+   "number": 6,
+   "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
+   "labels": [
+    "help wanted",
+    "bounty"
+   ],
+   "state": "open",
+   "created_at": "2026-12-08T08:27:56Z",
+   "updated_at": "2026-12-10T00:43:20Z",
+   "assignees": [],
+   "comments": 3,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "generic_bounty_label",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title",
+    "generic_bounty_label"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:1+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
    "key": "SPLURT-Station/S.P.L.U.R.T-tg#1463",
    "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
    "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
@@ -420,9 +461,9 @@
    ],
    "state": "open",
    "created_at": "2026-12-09T23:53:36Z",
-   "updated_at": "2026-12-09T23:53:36Z",
+   "updated_at": "2026-12-10T00:42:21Z",
    "assignees": [],
-   "comments": 0,
+   "comments": 1,
    "amount_usd": null,
    "noncash": false,
    "tier": "label_only",
@@ -443,6 +484,44 @@
     "amount:None+0",
     "competition:0+25",
     "age_days:0+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "hanzoai/benchmarks#8",
+   "url": "https://github.com/hanzoai/benchmarks/issues/8",
+   "repo": "hanzoai/benchmarks",
+   "number": 8,
+   "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
+   "labels": [
+    "help wanted",
+    "bounty"
+   ],
+   "state": "open",
+   "created_at": "2026-12-08T08:32:48Z",
+   "updated_at": "2026-12-10T00:38:19Z",
+   "assignees": [],
+   "comments": 5,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "generic_bounty_label",
+   "sources": [
+    "generic_bounty_label"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:1+10",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -521,44 +600,6 @@
     "amount:None+0",
     "competition:0+25",
     "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "hanzoai/benchmarks#8",
-   "url": "https://github.com/hanzoai/benchmarks/issues/8",
-   "repo": "hanzoai/benchmarks",
-   "number": 8,
-   "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
-   "labels": [
-    "help wanted",
-    "bounty"
-   ],
-   "state": "open",
-   "created_at": "2026-12-08T08:32:48Z",
-   "updated_at": "2026-12-09T21:54:14Z",
-   "assignees": [],
-   "comments": 4,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "generic_bounty_label",
-   "sources": [
-    "generic_bounty_label"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:1+10",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -722,44 +763,6 @@
    ]
   },
   {
-   "key": "hanzoai/research#6",
-   "url": "https://github.com/hanzoai/research/issues/6",
-   "repo": "hanzoai/research",
-   "number": 6,
-   "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
-   "labels": [
-    "help wanted",
-    "bounty"
-   ],
-   "state": "open",
-   "created_at": "2026-12-08T08:27:56Z",
-   "updated_at": "2026-12-08T18:14:58Z",
-   "assignees": [],
-   "comments": 2,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "generic_bounty_label",
-   "sources": [
-    "generic_bounty_label"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:1+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
    "key": "hanzoai/hips#100",
    "url": "https://github.com/hanzoai/hips/issues/100",
    "repo": "hanzoai/hips",
@@ -851,44 +854,6 @@
    "updated_at": "2026-12-08T18:04:54Z",
    "assignees": [],
    "comments": 1,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "generic_bounty_label",
-   "sources": [
-    "generic_bounty_label"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:1+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "hanzoai/research#7",
-   "url": "https://github.com/hanzoai/research/issues/7",
-   "repo": "hanzoai/research",
-   "number": 7,
-   "title": "Community bounty: Continual learning and test-time adaptation evaluation",
-   "labels": [
-    "help wanted",
-    "bounty"
-   ],
-   "state": "open",
-   "created_at": "2026-12-08T08:27:58Z",
-   "updated_at": "2026-12-08T12:43:45Z",
-   "assignees": [],
-   "comments": 4,
    "amount_usd": null,
    "noncash": false,
    "tier": "label_only",
@@ -1232,7 +1197,7 @@
    "labels": [],
    "state": "open",
    "created_at": "2026-12-10T00:16:45Z",
-   "updated_at": "2026-12-10T00:16:45Z",
+   "updated_at": "2026-12-10T00:35:52Z",
    "assignees": [],
    "comments": 0,
    "amount_usd": null,
@@ -1782,88 +1747,6 @@
    ]
   },
   {
-   "key": "Flame119052/tess#79",
-   "url": "https://github.com/Flame119052/tess/issues/79",
-   "repo": "Flame119052/tess",
-   "number": 79,
-   "title": "Check and hunt the Omarchy $100k HackerOne bounty program",
-   "labels": [
-    "area:bounty",
-    "kind:idea",
-    "status:inbox",
-    "priority:high"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T13:21:57Z",
-   "updated_at": "2026-12-09T13:31:04Z",
-   "assignees": [],
-   "comments": 1,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_dollar_title",
-   "sources": [
-    "bounty_amount_body",
-    "bounty_dollar_title"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "Flame119052/tess#55",
-   "url": "https://github.com/Flame119052/tess/issues/55",
-   "repo": "Flame119052/tess",
-   "number": 55,
-   "title": "Apply LoupeFactory lessons (evidence-gated memory and cold reviewers) to the bounty harness",
-   "labels": [
-    "area:bounty",
-    "kind:idea",
-    "status:inbox",
-    "priority:high"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T13:20:47Z",
-   "updated_at": "2026-12-09T13:30:58Z",
-   "assignees": [],
-   "comments": 1,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_dollar_title",
-   "sources": [
-    "bounty_amount_body",
-    "bounty_dollar_title"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
    "key": "abidranesh/typosquat_-_mal_package_tracker#368",
    "url": "https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/368",
    "repo": "abidranesh/typosquat_-_mal_package_tracker",
@@ -1875,169 +1758,6 @@
    "state": "open",
    "created_at": "2026-12-09T12:51:35Z",
    "updated_at": "2026-12-09T13:28:10Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_dollar_title",
-   "sources": [
-    "bounty_amount_body",
-    "bounty_dollar_title"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "Flame119052/tess#78",
-   "url": "https://github.com/Flame119052/tess/issues/78",
-   "repo": "Flame119052/tess",
-   "number": 78,
-   "title": "Apply to the Anthropic Cyber Verification Program for bounty work",
-   "labels": [
-    "area:bounty",
-    "kind:idea",
-    "status:inbox",
-    "priority:medium"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T13:21:54Z",
-   "updated_at": "2026-12-09T13:21:54Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_dollar_title",
-   "sources": [
-    "bounty_dollar_title"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "Flame119052/tess#66",
-   "url": "https://github.com/Flame119052/tess/issues/66",
-   "repo": "Flame119052/tess",
-   "number": 66,
-   "title": "Try Cloudflare's open-source security-auditor skill on a bounty target",
-   "labels": [
-    "area:bounty",
-    "kind:idea",
-    "status:inbox",
-    "priority:medium"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T13:21:19Z",
-   "updated_at": "2026-12-09T13:21:19Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_dollar_title",
-   "sources": [
-    "bounty_amount_body",
-    "bounty_dollar_title"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "Flame119052/tess#58",
-   "url": "https://github.com/Flame119052/tess/issues/58",
-   "repo": "Flame119052/tess",
-   "number": 58,
-   "title": "Use Bridgeguard attack classes as a checklist for the bounty harness",
-   "labels": [
-    "area:bounty",
-    "kind:idea",
-    "status:inbox",
-    "priority:medium"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T13:20:56Z",
-   "updated_at": "2026-12-09T13:20:56Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_dollar_title",
-   "sources": [
-    "bounty_amount_body",
-    "bounty_dollar_title"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "Flame119052/tess#56",
-   "url": "https://github.com/Flame119052/tess/issues/56",
-   "repo": "Flame119052/tess",
-   "number": 56,
-   "title": "Harden the bounty harness against prompt injection from in-scope targets",
-   "labels": [
-    "area:bounty",
-    "kind:idea",
-    "status:inbox",
-    "priority:high"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T13:20:50Z",
-   "updated_at": "2026-12-09T13:20:50Z",
    "assignees": [],
    "comments": 0,
    "amount_usd": null,
@@ -2385,7 +2105,7 @@
     "sponsor:label_only+8",
     "amount:None+0",
     "competition:0+25",
-    "age_days:0+10",
+    "age_days:1+10",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -2430,15 +2150,89 @@
    ]
   },
   {
-   "key": "Monkestation/Monkestation2.0#13324",
-   "url": "https://github.com/Monkestation/Monkestation2.0/issues/13324",
+   "key": "Monkestation/Monkestation2.0#13325",
+   "url": "https://github.com/Monkestation/Monkestation2.0/issues/13325",
    "repo": "Monkestation/Monkestation2.0",
-   "number": 13324,
-   "title": "uh got vampire after being mindshielded",
+   "number": 13325,
+   "title": "Athletic Fishing Glove Holodeck bug",
    "labels": [],
    "state": "open",
-   "created_at": "2026-12-10T00:28:57Z",
-   "updated_at": "2026-12-10T00:28:57Z",
+   "created_at": "2026-12-10T00:36:11Z",
+   "updated_at": "2026-12-10T00:43:07Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:0+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "cybersicilian/exilecraft#2527",
+   "url": "https://github.com/cybersicilian/exilecraft/issues/2527",
+   "repo": "cybersicilian/exilecraft",
+   "number": 2527,
+   "title": "HBM port slice 5: nukes with crater and fallout, claims rules and performance budget",
+   "labels": [
+    "enhancement",
+    "epic",
+    "sweep-2026-12-09"
+   ],
+   "state": "open",
+   "created_at": "2026-12-07T03:46:44Z",
+   "updated_at": "2026-12-10T00:42:23Z",
+   "assignees": [],
+   "comments": 2,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 49,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:2+10",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "solaranoir/faultline-frontier#297",
+   "url": "https://github.com/solaranoir/faultline-frontier/issues/297",
+   "repo": "solaranoir/faultline-frontier",
+   "number": 297,
+   "title": "Proving Grounds coverage for early lessons",
+   "labels": [],
+   "state": "open",
+   "created_at": "2026-12-10T00:13:58Z",
+   "updated_at": "2026-12-10T00:34:34Z",
    "assignees": [],
    "comments": 0,
    "amount_usd": null,
@@ -2475,7 +2269,7 @@
    ],
    "state": "open",
    "created_at": "2026-12-08T05:17:49Z",
-   "updated_at": "2026-12-10T00:14:17Z",
+   "updated_at": "2026-12-10T00:33:10Z",
    "assignees": [],
    "comments": 0,
    "amount_usd": null,
@@ -2496,79 +2290,6 @@
     "amount:None+0",
     "competition:0+25",
     "age_days:1+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "solaranoir/faultline-frontier#297",
-   "url": "https://github.com/solaranoir/faultline-frontier/issues/297",
-   "repo": "solaranoir/faultline-frontier",
-   "number": 297,
-   "title": "Proving Grounds coverage for early lessons",
-   "labels": [],
-   "state": "open",
-   "created_at": "2026-12-10T00:13:58Z",
-   "updated_at": "2026-12-10T00:13:58Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "VlcekM/MeitouClient#2275",
-   "url": "https://github.com/VlcekM/MeitouClient/issues/2275",
-   "repo": "VlcekM/MeitouClient",
-   "number": 2275,
-   "title": "Feedback: Ashlands Space Cable",
-   "labels": [
-    "area:world",
-    "feedback"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T23:34:53Z",
-   "updated_at": "2026-12-10T00:04:59Z",
-   "assignees": [],
-   "comments": 1,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -2746,7 +2467,7 @@
     "sponsor:label_only+8",
     "amount:None+0",
     "competition:0+25",
-    "age_days:0+10",
+    "age_days:1+10",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -3720,44 +3441,6 @@
    ]
   },
   {
-   "key": "post-quantum-reserve/core#65",
-   "url": "https://github.com/post-quantum-reserve/core/issues/65",
-   "repo": "post-quantum-reserve/core",
-   "number": 65,
-   "title": "Tracking: Static per-scheme_id verification weight, witness metering & relay DoS policy (ARCHITECTURE.md \u00a74)",
-   "labels": [
-    "enhancement",
-    "rust"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T16:03:32Z",
-   "updated_at": "2026-12-09T16:03:32Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
    "key": "jk9321/Android-Netrunner-Digital#97",
    "url": "https://github.com/jk9321/Android-Netrunner-Digital/issues/97",
    "repo": "jk9321/Android-Netrunner-Digital",
@@ -4568,86 +4251,6 @@
    ]
   },
   {
-   "key": "Flame119052/tess#57",
-   "url": "https://github.com/Flame119052/tess/issues/57",
-   "repo": "Flame119052/tess",
-   "number": 57,
-   "title": "Try HackerAI to turn hackbot hits into reports",
-   "labels": [
-    "area:bounty",
-    "kind:idea",
-    "status:inbox",
-    "priority:medium"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T13:20:53Z",
-   "updated_at": "2026-12-09T13:20:53Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "Flame119052/tess#52",
-   "url": "https://github.com/Flame119052/tess/issues/52",
-   "repo": "Flame119052/tess",
-   "number": 52,
-   "title": "Run our hackbot against the Hackbot-Arena challenges",
-   "labels": [
-    "area:bounty",
-    "kind:idea",
-    "status:inbox",
-    "priority:medium"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T13:20:39Z",
-   "updated_at": "2026-12-09T13:20:39Z",
-   "assignees": [],
-   "comments": 0,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
    "key": "InferMatrixLab/InferRSI#1250",
    "url": "https://github.com/InferMatrixLab/InferRSI/issues/1250",
    "repo": "InferMatrixLab/InferRSI",
@@ -4663,44 +4266,6 @@
    "updated_at": "2026-12-09T13:13:44Z",
    "assignees": [],
    "comments": 28,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 49,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "post-quantum-reserve/core#57",
-   "url": "https://github.com/post-quantum-reserve/core/issues/57",
-   "repo": "post-quantum-reserve/core",
-   "number": 57,
-   "title": "Tracking: Mersenne31 decoders must use from_canonical (ARCHITECTURE.md A5)",
-   "labels": [
-    "enhancement",
-    "rust"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T12:07:26Z",
-   "updated_at": "2026-12-09T12:18:07Z",
-   "assignees": [],
-   "comments": 0,
    "amount_usd": null,
    "noncash": false,
    "tier": "label_only",
@@ -5542,44 +5107,6 @@
    ]
   },
   {
-   "key": "fitzss/valun-open#20",
-   "url": "https://github.com/fitzss/valun-open/issues/20",
-   "repo": "fitzss/valun-open",
-   "number": 20,
-   "title": "Bounty Bill (Drop 2 #6 \u00b7 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity)",
-   "labels": [
-    "help wanted",
-    "bounty"
-   ],
-   "state": "open",
-   "created_at": "2026-12-02T23:11:20Z",
-   "updated_at": "2026-12-03T00:17:24Z",
-   "assignees": [],
-   "comments": 3,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "generic_bounty_label",
-   "sources": [
-    "generic_bounty_label"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 46,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:7+7",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
    "key": "maxjonata/LotJ-MudForge-Plugin#42",
    "url": "https://github.com/maxjonata/LotJ-MudForge-Plugin/issues/42",
    "repo": "maxjonata/LotJ-MudForge-Plugin",
@@ -5647,7 +5174,7 @@
     "sponsor:label_only+8",
     "amount:None+0",
     "competition:0+25",
-    "age_days:13+7",
+    "age_days:14+7",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -5759,7 +5286,7 @@
     "sponsor:label_only+8",
     "amount:None+0",
     "competition:0+25",
-    "age_days:13+7",
+    "age_days:14+7",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -5796,7 +5323,7 @@
     "sponsor:label_only+8",
     "amount:None+0",
     "competition:0+25",
-    "age_days:13+7",
+    "age_days:14+7",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -5938,7 +5465,6 @@
    "eligibility": "open",
    "program": "bounty_dollar_title",
    "sources": [
-    "bounty_amount_body",
     "bounty_dollar_title"
    ],
    "banned_platform": false,
@@ -6025,6 +5551,240 @@
     "amount:None+0",
     "competition:0+25",
     "age_days:10+7",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "GenerativeFinance/gefi#95",
+   "url": "https://github.com/GenerativeFinance/gefi/issues/95",
+   "repo": "GenerativeFinance/gefi",
+   "number": 95,
+   "title": "[Claude Design 01] Build the workspace shell, role context, navigation and onboarding",
+   "labels": [
+    "enhancement",
+    "priority:P1",
+    "work:design",
+    "audit:2026-11-30",
+    "state:blocked"
+   ],
+   "state": "open",
+   "created_at": "2026-12-01T00:18:16Z",
+   "updated_at": "2026-12-10T00:46:36Z",
+   "assignees": [],
+   "comments": 15,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 46,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:9+7",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "cybersicilian/exilecraft#2384",
+   "url": "https://github.com/cybersicilian/exilecraft/issues/2384",
+   "repo": "cybersicilian/exilecraft",
+   "number": 2384,
+   "title": "Perk icons: near-repeat objects across skills, and a few muddy 16 px fits",
+   "labels": [
+    "needs-art",
+    "sweep-2026-12-09"
+   ],
+   "state": "open",
+   "created_at": "2026-12-05T22:10:07Z",
+   "updated_at": "2026-12-10T00:41:29Z",
+   "assignees": [],
+   "comments": 1,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 46,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:4+7",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "cybersicilian/exilecraft#1732",
+   "url": "https://github.com/cybersicilian/exilecraft/issues/1732",
+   "repo": "cybersicilian/exilecraft",
+   "number": 1732,
+   "title": "Exile AI 18: variety in play: the memory kept per character, offers that differ, text openings (#1729's play side)",
+   "labels": [
+    "enhancement",
+    "epic",
+    "sweep-2026-12-09"
+   ],
+   "state": "open",
+   "created_at": "2026-12-02T11:53:43Z",
+   "updated_at": "2026-12-10T00:36:58Z",
+   "assignees": [],
+   "comments": 2,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 46,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:7+7",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "GenerativeFinance/gefi#57",
+   "url": "https://github.com/GenerativeFinance/gefi/issues/57",
+   "repo": "GenerativeFinance/gefi",
+   "number": 57,
+   "title": "GenerativeFinance programme \u2014 audit remediation, Claude Design and 92 model experiments",
+   "labels": [
+    "documentation",
+    "priority:P1",
+    "audit:2026-11-30",
+    "state:ready"
+   ],
+   "state": "open",
+   "created_at": "2026-12-01T00:12:45Z",
+   "updated_at": "2026-12-10T00:35:49Z",
+   "assignees": [],
+   "comments": 330,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 46,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:9+7",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "cybersicilian/exilecraft#1553",
+   "url": "https://github.com/cybersicilian/exilecraft/issues/1553",
+   "repo": "cybersicilian/exilecraft",
+   "number": 1553,
+   "title": "Crime perks that wait on Legends: factions, sieges, artifacts and camps (#1501)",
+   "labels": [
+    "epic",
+    "sweep-2026-12-09"
+   ],
+   "state": "open",
+   "created_at": "2026-12-01T19:36:50Z",
+   "updated_at": "2026-12-10T00:35:22Z",
+   "assignees": [],
+   "comments": 1,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 46,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:8+7",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "cybersicilian/exilecraft#1501",
+   "url": "https://github.com/cybersicilian/exilecraft/issues/1501",
+   "repo": "cybersicilian/exilecraft",
+   "number": 1501,
+   "title": "Niche skills wave 5 (crime): build the 16",
+   "labels": [
+    "epic",
+    "sweep-2026-12-09"
+   ],
+   "state": "open",
+   "created_at": "2026-12-01T17:55:38Z",
+   "updated_at": "2026-12-10T00:35:01Z",
+   "assignees": [],
+   "comments": 3,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 46,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:8+7",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -6140,46 +5900,6 @@
     "amount:None+0",
     "competition:0+25",
     "age_days:4+7",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "GenerativeFinance/gefi#57",
-   "url": "https://github.com/GenerativeFinance/gefi/issues/57",
-   "repo": "GenerativeFinance/gefi",
-   "number": 57,
-   "title": "GenerativeFinance programme \u2014 audit remediation, Claude Design and 92 model experiments",
-   "labels": [
-    "documentation",
-    "priority:P1",
-    "audit:2026-11-30",
-    "state:ready"
-   ],
-   "state": "open",
-   "created_at": "2026-12-01T00:12:45Z",
-   "updated_at": "2026-12-09T22:18:13Z",
-   "assignees": [],
-   "comments": 329,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 46,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:9+7",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -6398,47 +6118,6 @@
     "amount:None+0",
     "competition:0+25",
     "age_days:12+7",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "GenerativeFinance/gefi#95",
-   "url": "https://github.com/GenerativeFinance/gefi/issues/95",
-   "repo": "GenerativeFinance/gefi",
-   "number": 95,
-   "title": "[Claude Design 01] Build the workspace shell, role context, navigation and onboarding",
-   "labels": [
-    "enhancement",
-    "priority:P1",
-    "work:design",
-    "audit:2026-11-30",
-    "state:blocked"
-   ],
-   "state": "open",
-   "created_at": "2026-12-01T00:18:16Z",
-   "updated_at": "2026-12-09T13:35:31Z",
-   "assignees": [],
-   "comments": 14,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 46,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:9+7",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -7395,6 +7074,44 @@
    ]
   },
   {
+   "key": "ajv-validator/ajv#1745",
+   "url": "https://github.com/ajv-validator/ajv/issues/1745",
+   "repo": "ajv-validator/ajv",
+   "number": 1745,
+   "title": "Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root)",
+   "labels": [
+    "enhancement",
+    "bounty"
+   ],
+   "state": "open",
+   "created_at": "2021-08-31T01:57:26Z",
+   "updated_at": "2026-12-10T00:45:21Z",
+   "assignees": [],
+   "comments": 17,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "generic_bounty_label",
+   "sources": [
+    "generic_bounty_label"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 40,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:1926+1",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
    "key": "stride3d/stride#24",
    "url": "https://github.com/stride3d/stride/issues/24",
    "repo": "stride3d/stride",
@@ -7506,44 +7223,6 @@
     "amount:None+0",
     "competition:0+25",
     "age_days:4544+1",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "ajv-validator/ajv#1745",
-   "url": "https://github.com/ajv-validator/ajv/issues/1745",
-   "repo": "ajv-validator/ajv",
-   "number": 1745,
-   "title": "Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root)",
-   "labels": [
-    "enhancement",
-    "bounty"
-   ],
-   "state": "open",
-   "created_at": "2021-08-31T01:57:26Z",
-   "updated_at": "2026-12-08T16:11:29Z",
-   "assignees": [],
-   "comments": 16,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "generic_bounty_label",
-   "sources": [
-    "generic_bounty_label"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 40,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:1926+1",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -7992,7 +7671,6 @@
    "eligibility": "open",
    "program": "bounty_dollar_title",
    "sources": [
-    "bounty_amount_body",
     "bounty_dollar_title"
    ],
    "banned_platform": false,
@@ -8031,7 +7709,6 @@
    "eligibility": "open",
    "program": "bounty_dollar_title",
    "sources": [
-    "bounty_amount_body",
     "bounty_dollar_title"
    ],
    "banned_platform": false,
@@ -8079,6 +7756,80 @@
     "amount:None+0",
     "competition:0+25",
     "age_days:165+1",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "Yuliya65/AutoAgents#13",
+   "url": "https://github.com/Yuliya65/AutoAgents/issues/13",
+   "repo": "Yuliya65/AutoAgents",
+   "number": 13,
+   "title": "litellm-0.7.5-py3-none-any.whl: 39 vulnerabilities (highest severity is: 10.0)",
+   "labels": [
+    "Mend: dependency security vulnerability"
+   ],
+   "state": "open",
+   "created_at": "2025-11-19T16:27:29Z",
+   "updated_at": "2026-12-10T00:45:39Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 40,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:385+1",
+    "eligibility:open+6",
+    "fit+0",
+    "no_stated_amount"
+   ]
+  },
+  {
+   "key": "hugh-mend/npmtest#9",
+   "url": "https://github.com/hugh-mend/npmtest/issues/9",
+   "repo": "hugh-mend/npmtest",
+   "number": 9,
+   "title": "axios-0.27.2.tgz: 33 vulnerabilities (highest severity is: 9.3)",
+   "labels": [
+    "Mend: dependency security vulnerability"
+   ],
+   "state": "open",
+   "created_at": "2023-11-17T00:12:03Z",
+   "updated_at": "2026-12-10T00:43:27Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": false,
+   "enriched": false,
+   "score": 40,
+   "verdict": "logged",
+   "reasons": [
+    "sponsor:label_only+8",
+    "amount:None+0",
+    "competition:0+25",
+    "age_days:1119+1",
     "eligibility:open+6",
     "fit+0",
     "no_stated_amount"
@@ -10425,146 +10176,6 @@
    ]
   },
   {
-   "key": "amaybaum-prod/spectrum#160",
-   "url": "https://github.com/amaybaum-prod/spectrum/issues/160",
-   "repo": "amaybaum-prod/spectrum",
-   "number": 160,
-   "title": "apollo-server-express-2.9.12.tgz: 37 vulnerabilities (highest severity is: 9.8) [alpha] (reachable)",
-   "labels": [],
-   "state": "open",
-   "created_at": "2026-03-17T08:25:04Z",
-   "updated_at": "2026-12-09T12:03:22Z",
-   "assignees": [],
-   "comments": 3,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 40,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:267+1",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "amaybaum-prod/spectrum#153",
-   "url": "https://github.com/amaybaum-prod/spectrum/issues/153",
-   "repo": "amaybaum-prod/spectrum",
-   "number": 153,
-   "title": "http-proxy-middleware-1.0.4.tgz: 22 vulnerabilities (highest severity is: 8.1) [alpha] (reachable)",
-   "labels": [],
-   "state": "open",
-   "created_at": "2026-03-17T08:24:58Z",
-   "updated_at": "2026-12-09T12:03:16Z",
-   "assignees": [],
-   "comments": 4,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 40,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:267+1",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "amaybaum-prod/shopware#148",
-   "url": "https://github.com/amaybaum-prod/shopware/issues/148",
-   "repo": "amaybaum-prod/shopware",
-   "number": 148,
-   "title": "e2e-testsuite-platform-7.0.5.tgz: 50 vulnerabilities (highest severity is: 9.8) [trunk] (reachable)",
-   "labels": [],
-   "state": "open",
-   "created_at": "2026-02-25T09:06:42Z",
-   "updated_at": "2026-12-09T12:03:09Z",
-   "assignees": [],
-   "comments": 20,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 40,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:287+1",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
-   "key": "amaybaum-prod/spectrum#125",
-   "url": "https://github.com/amaybaum-prod/spectrum/issues/125",
-   "repo": "amaybaum-prod/spectrum",
-   "number": 125,
-   "title": "apollo-server-express-2.5.0-alpha.0.tgz: 43 vulnerabilities (highest severity is: 9.9) [alpha] (reachable)",
-   "labels": [],
-   "state": "open",
-   "created_at": "2026-02-25T08:49:24Z",
-   "updated_at": "2026-12-09T12:03:04Z",
-   "assignees": [],
-   "comments": 4,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "enriched": false,
-   "score": 40,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:None+0",
-    "competition:0+25",
-    "age_days:287+1",
-    "eligibility:open+6",
-    "fit+0",
-    "no_stated_amount"
-   ]
-  },
-  {
    "key": "shanalikhan/code-settings-sync#143",
    "url": "https://github.com/shanalikhan/code-settings-sync/issues/143",
    "repo": "shanalikhan/code-settings-sync",
@@ -10928,57 +10539,6 @@
    ]
   },
   {
-   "key": "post-quantum-reserve/core#63",
-   "url": "https://github.com/post-quantum-reserve/core/issues/63",
-   "repo": "post-quantum-reserve/core",
-   "number": 63,
-   "title": "[Draft / Architecture Review] Two-Track scheme_id Strategy (shrincspl.us) & Borrow-vs-Prove Infrastructure Doctrine",
-   "labels": [
-    "rfc"
-   ],
-   "state": "open",
-   "created_at": "2026-12-09T15:48:47Z",
-   "updated_at": "2026-12-09T16:04:19Z",
-   "assignees": [],
-   "comments": 2,
-   "amount_usd": 100.0,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": false,
-   "excluded": false,
-   "repo_archived": false,
-   "repo_stars": 0,
-   "repo_language": "Rust",
-   "repo_pushed_at": "2026-12-09T16:05:05Z",
-   "repo_created_at": "2026-12-09T01:29:56Z",
-   "open_prs": 0,
-   "merged_prs": 0,
-   "closed_prs": 6,
-   "claim_comments": 0,
-   "maintainer_comments": 2,
-   "other_comments": 0,
-   "ai_policy": {
-    "banned": false
-   },
-   "enriched": true,
-   "score": 29,
-   "verdict": "logged",
-   "reasons": [
-    "sponsor:label_only+8",
-    "amount:100.0+13",
-    "competition:6+5",
-    "age_days:0+10",
-    "eligibility:open+6",
-    "fit+2",
-    "low_trust_new_repo-15"
-   ]
-  },
-  {
    "key": "xpex-systems-ai/GXEON-Wallet-Command-Center#3",
    "url": "https://github.com/xpex-systems-ai/GXEON-Wallet-Command-Center/issues/3",
    "repo": "xpex-systems-ai/GXEON-Wallet-Command-Center",
@@ -11162,7 +10722,7 @@
    "banned_platform": false,
    "excluded": false,
    "repo_archived": false,
-   "repo_stars": 16836,
+   "repo_stars": 16837,
    "repo_language": "C++",
    "repo_pushed_at": "2026-12-09T14:47:31Z",
    "repo_created_at": "2022-07-16T11:01:21Z",
@@ -11366,7 +10926,7 @@
    "banned_platform": false,
    "excluded": false,
    "repo_archived": false,
-   "repo_stars": 15662,
+   "repo_stars": 15663,
    "repo_language": "Java",
    "repo_pushed_at": "2026-12-02T07:50:54Z",
    "repo_created_at": "2014-04-23T19:28:47Z",
@@ -12025,7 +11585,7 @@
    "repo_archived": false,
    "repo_stars": 0,
    "repo_language": "TypeScript",
-   "repo_pushed_at": "2026-12-10T00:14:57Z",
+   "repo_pushed_at": "2026-12-10T00:51:04Z",
    "repo_created_at": "2026-10-26T10:04:13Z",
    "open_prs": 0,
    "merged_prs": 0,
@@ -13169,7 +12729,6 @@
    "eligibility": "open",
    "program": "generic_bounty_label",
    "sources": [
-    "bounty_amount_body",
     "bounty_dollar_title",
     "generic_bounty_label"
    ],
@@ -15853,7 +15412,7 @@
    "banned_platform": true,
    "excluded": false,
    "repo_archived": false,
-   "repo_stars": 15662,
+   "repo_stars": 15663,
    "repo_language": "Java",
    "repo_pushed_at": "2026-12-02T07:50:54Z",
    "repo_created_at": "2014-04-23T19:28:47Z",
@@ -19183,6 +18742,39 @@
    ]
   },
   {
+   "key": "Ikalus1988/MisakaNet#6562",
+   "url": "https://github.com/Ikalus1988/MisakaNet/issues/6562",
+   "repo": "Ikalus1988/MisakaNet",
+   "number": 6562,
+   "title": "[feedback] Funding/claim-state triage for question-bounties: one-command evidence from a screening CLI",
+   "labels": [
+    "needs-ac"
+   ],
+   "state": "open",
+   "created_at": "2026-12-10T00:40:56Z",
+   "updated_at": "2026-12-10T00:50:45Z",
+   "assignees": [],
+   "comments": 1,
+   "amount_usd": 39.0,
+   "noncash": false,
+   "tier": "platform_escrow",
+   "eligibility": "open",
+   "program": "opire_reward_comment",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title",
+    "opire_reward_comment"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
    "key": "jdz-green/bounty-desk#2",
    "url": "https://github.com/jdz-green/bounty-desk/issues/2",
    "repo": "jdz-green/bounty-desk",
@@ -19243,6 +18835,36 @@
    "verdict": "rejected",
    "reasons": [
     "aggregator_mirror_or_grant"
+   ]
+  },
+  {
+   "key": "FinesseStudioLab/Trivela#1702",
+   "url": "https://github.com/FinesseStudioLab/Trivela/issues/1702",
+   "repo": "FinesseStudioLab/Trivela",
+   "number": 1702,
+   "title": "Bug bounty reward confirmation",
+   "labels": [],
+   "state": "open",
+   "created_at": "2026-12-09T20:21:10Z",
+   "updated_at": "2026-12-09T20:35:58Z",
+   "assignees": [],
+   "comments": 2,
+   "amount_usd": 5000.0,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_dollar_title",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
    ]
   },
   {
@@ -19721,6 +19343,250 @@
    ]
   },
   {
+   "key": "Flame119052/tess#79",
+   "url": "https://github.com/Flame119052/tess/issues/79",
+   "repo": "Flame119052/tess",
+   "number": 79,
+   "title": "Check and hunt the Omarchy $100k HackerOne bounty program",
+   "labels": [
+    "area:bounty",
+    "kind:idea",
+    "status:inbox",
+    "priority:high"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T13:21:57Z",
+   "updated_at": "2026-12-09T13:31:04Z",
+   "assignees": [],
+   "comments": 1,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_dollar_title",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "Flame119052/tess#55",
+   "url": "https://github.com/Flame119052/tess/issues/55",
+   "repo": "Flame119052/tess",
+   "number": 55,
+   "title": "Apply LoupeFactory lessons (evidence-gated memory and cold reviewers) to the bounty harness",
+   "labels": [
+    "area:bounty",
+    "kind:idea",
+    "status:inbox",
+    "priority:high"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T13:20:47Z",
+   "updated_at": "2026-12-09T13:30:58Z",
+   "assignees": [],
+   "comments": 1,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_dollar_title",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "Flame119052/tess#51",
+   "url": "https://github.com/Flame119052/tess/issues/51",
+   "repo": "Flame119052/tess",
+   "number": 51,
+   "title": "Build a bug-bounty harness: OpenCode + Burp MCP + browser MCP + endpoint checklist",
+   "labels": [
+    "area:bounty",
+    "kind:idea",
+    "status:inbox",
+    "priority:high"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T13:20:36Z",
+   "updated_at": "2026-12-09T13:30:51Z",
+   "assignees": [],
+   "comments": 1,
+   "amount_usd": 750.0,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_dollar_title",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "Flame119052/tess#78",
+   "url": "https://github.com/Flame119052/tess/issues/78",
+   "repo": "Flame119052/tess",
+   "number": 78,
+   "title": "Apply to the Anthropic Cyber Verification Program for bounty work",
+   "labels": [
+    "area:bounty",
+    "kind:idea",
+    "status:inbox",
+    "priority:medium"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T13:21:54Z",
+   "updated_at": "2026-12-09T13:21:54Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_dollar_title",
+   "sources": [
+    "bounty_dollar_title"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "Flame119052/tess#66",
+   "url": "https://github.com/Flame119052/tess/issues/66",
+   "repo": "Flame119052/tess",
+   "number": 66,
+   "title": "Try Cloudflare's open-source security-auditor skill on a bounty target",
+   "labels": [
+    "area:bounty",
+    "kind:idea",
+    "status:inbox",
+    "priority:medium"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T13:21:19Z",
+   "updated_at": "2026-12-09T13:21:19Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_dollar_title",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "Flame119052/tess#58",
+   "url": "https://github.com/Flame119052/tess/issues/58",
+   "repo": "Flame119052/tess",
+   "number": 58,
+   "title": "Use Bridgeguard attack classes as a checklist for the bounty harness",
+   "labels": [
+    "area:bounty",
+    "kind:idea",
+    "status:inbox",
+    "priority:medium"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T13:20:56Z",
+   "updated_at": "2026-12-09T13:20:56Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_dollar_title",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "Flame119052/tess#56",
+   "url": "https://github.com/Flame119052/tess/issues/56",
+   "repo": "Flame119052/tess",
+   "number": 56,
+   "title": "Harden the bounty harness against prompt injection from in-scope targets",
+   "labels": [
+    "area:bounty",
+    "kind:idea",
+    "status:inbox",
+    "priority:high"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T13:20:50Z",
+   "updated_at": "2026-12-09T13:20:50Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_dollar_title",
+   "sources": [
+    "bounty_amount_body",
+    "bounty_dollar_title"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
    "key": "bad-antics/lateralus-lang#1657",
    "url": "https://github.com/bad-antics/lateralus-lang/issues/1657",
    "repo": "bad-antics/lateralus-lang",
@@ -20064,7 +19930,6 @@
    "eligibility": "open",
    "program": "bounty_dollar_title",
    "sources": [
-    "bounty_amount_body",
     "bounty_dollar_title"
    ],
    "banned_platform": false,
@@ -20746,92 +20611,65 @@
    ]
   },
   {
-   "key": "paraloom-labs/paraloom-core#1793",
-   "url": "https://github.com/paraloom-labs/paraloom-core/issues/1793",
-   "repo": "paraloom-labs/paraloom-core",
-   "number": 1793,
-   "title": "[Bug Bounty - Medium] Persisted bridge_cursor with in-memory ShieldedPool::new() permanently drops pre-restart commitments and supply on node restart",
+   "key": "dmarzzz/shade-tree-node#478",
+   "url": "https://github.com/dmarzzz/shade-tree-node/issues/478",
+   "repo": "dmarzzz/shade-tree-node",
+   "number": 478,
+   "title": "Roadmap: ShadeNet on Ethereum mainnet (staking set, private chain reads, real-money gates)",
    "labels": [],
    "state": "open",
-   "created_at": "2026-12-07T04:26:12Z",
-   "updated_at": "2026-12-08T23:43:06Z",
+   "created_at": "2026-12-10T00:58:45Z",
+   "updated_at": "2026-12-10T00:58:45Z",
    "assignees": [],
-   "comments": 1,
+   "comments": 0,
    "amount_usd": null,
    "noncash": false,
    "tier": "label_only",
    "eligibility": "open",
-   "program": "bounty_dollar_title",
+   "program": "bounty_amount_body",
    "sources": [
-    "bounty_dollar_title"
+    "bounty_amount_body"
    ],
    "banned_platform": false,
-   "excluded": true,
+   "excluded": false,
    "enriched": false,
    "score": 0,
    "verdict": "rejected",
    "reasons": [
-    "excluded_repo"
+    "meta_or_agent_experiment"
    ]
   },
   {
-   "key": "paraloom-labs/paraloom-core#1801",
-   "url": "https://github.com/paraloom-labs/paraloom-core/issues/1801",
-   "repo": "paraloom-labs/paraloom-core",
-   "number": 1801,
-   "title": "[BOUNTY] Medium: unbounded pending incoming connections + no handshake timeout \u2192 FD exhaustion partitions the validator",
-   "labels": [],
+   "key": "limitlessprojects/Go-Hybrid#186",
+   "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/186",
+   "repo": "limitlessprojects/Go-Hybrid",
+   "number": 186,
+   "title": "[wildcard] Erase the .hy / .go Split: Whole-Package Tier-0 Checking via Native Go AST and Export-Data Analysis",
+   "labels": [
+    "\ud83d\udc8e Bounty",
+    "wildcard"
+   ],
    "state": "open",
-   "created_at": "2026-12-08T09:29:55Z",
-   "updated_at": "2026-12-08T22:44:19Z",
+   "created_at": "2026-10-15T12:09:37Z",
+   "updated_at": "2026-12-10T00:38:16Z",
    "assignees": [],
-   "comments": 1,
+   "comments": 7,
    "amount_usd": null,
    "noncash": false,
    "tier": "label_only",
    "eligibility": "open",
-   "program": "bounty_dollar_title",
+   "program": "bounty_amount_body",
    "sources": [
-    "bounty_dollar_title"
+    "bounty_amount_body"
    ],
-   "banned_platform": false,
+   "banned_platform": true,
    "excluded": true,
    "enriched": false,
    "score": 0,
    "verdict": "rejected",
    "reasons": [
     "excluded_repo",
-    "reporter_owned_security_submission"
-   ]
-  },
-  {
-   "key": "paraloom-labs/paraloom-core#1783",
-   "url": "https://github.com/paraloom-labs/paraloom-core/issues/1783",
-   "repo": "paraloom-labs/paraloom-core",
-   "number": 1783,
-   "title": "[BOUNTY] Low: Unlock 5-attempt lockout resets every time the popup is reopened",
-   "labels": [],
-   "state": "open",
-   "created_at": "2026-12-05T09:25:32Z",
-   "updated_at": "2026-12-08T22:32:42Z",
-   "assignees": [],
-   "comments": 1,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_dollar_title",
-   "sources": [
-    "bounty_dollar_title"
-   ],
-   "banned_platform": false,
-   "excluded": true,
-   "enriched": false,
-   "score": 0,
-   "verdict": "rejected",
-   "reasons": [
-    "excluded_repo",
-    "reporter_owned_security_submission"
+    "platform_bans_ai_agents"
    ]
   },
   {
@@ -21576,6 +21414,100 @@
    ]
   },
   {
+   "key": "post-quantum-reserve/core#63",
+   "url": "https://github.com/post-quantum-reserve/core/issues/63",
+   "repo": "post-quantum-reserve/core",
+   "number": 63,
+   "title": "[Draft / Architecture Review] Two-Track scheme_id Strategy (shrincspl.us) & Borrow-vs-Prove Infrastructure Doctrine",
+   "labels": [
+    "rfc"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T15:48:47Z",
+   "updated_at": "2026-12-09T16:04:19Z",
+   "assignees": [],
+   "comments": 2,
+   "amount_usd": 100.0,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "post-quantum-reserve/core#65",
+   "url": "https://github.com/post-quantum-reserve/core/issues/65",
+   "repo": "post-quantum-reserve/core",
+   "number": 65,
+   "title": "Tracking: Static per-scheme_id verification weight, witness metering & relay DoS policy (ARCHITECTURE.md \u00a74)",
+   "labels": [
+    "enhancement",
+    "rust"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T16:03:32Z",
+   "updated_at": "2026-12-09T16:03:32Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "post-quantum-reserve/core#64",
+   "url": "https://github.com/post-quantum-reserve/core/issues/64",
+   "repo": "post-quantum-reserve/core",
+   "number": 64,
+   "title": "[Draft / RFC-004 Review] Model B+: Zero-Block-0, Zero-Founder Streamed Work Pool (<=2.5%) + >=97.5% PoW & Slow-Start Launch",
+   "labels": [
+    "rfc"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T15:55:02Z",
+   "updated_at": "2026-12-09T15:55:02Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": 4810.0,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
    "key": "limitlessprojects/Go-Hybrid#5515",
    "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5515",
    "repo": "limitlessprojects/Go-Hybrid",
@@ -21602,39 +21534,6 @@
    "verdict": "rejected",
    "reasons": [
     "excluded_repo"
-   ]
-  },
-  {
-   "key": "limitlessprojects/Go-Hybrid#186",
-   "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/186",
-   "repo": "limitlessprojects/Go-Hybrid",
-   "number": 186,
-   "title": "[wildcard] Erase the .hy / .go Split: Whole-Package Tier-0 Checking via Native Go AST and Export-Data Analysis",
-   "labels": [
-    "\ud83d\udc8e Bounty",
-    "wildcard"
-   ],
-   "state": "open",
-   "created_at": "2026-10-15T12:09:37Z",
-   "updated_at": "2026-12-09T15:42:07Z",
-   "assignees": [],
-   "comments": 6,
-   "amount_usd": null,
-   "noncash": false,
-   "tier": "label_only",
-   "eligibility": "open",
-   "program": "bounty_amount_body",
-   "sources": [
-    "bounty_amount_body"
-   ],
-   "banned_platform": true,
-   "excluded": true,
-   "enriched": false,
-   "score": 0,
-   "verdict": "rejected",
-   "reasons": [
-    "excluded_repo",
-    "platform_bans_ai_agents"
    ]
   },
   {
@@ -21889,6 +21788,74 @@
    ]
   },
   {
+   "key": "Flame119052/tess#57",
+   "url": "https://github.com/Flame119052/tess/issues/57",
+   "repo": "Flame119052/tess",
+   "number": 57,
+   "title": "Try HackerAI to turn hackbot hits into reports",
+   "labels": [
+    "area:bounty",
+    "kind:idea",
+    "status:inbox",
+    "priority:medium"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T13:20:53Z",
+   "updated_at": "2026-12-09T13:20:53Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "Flame119052/tess#52",
+   "url": "https://github.com/Flame119052/tess/issues/52",
+   "repo": "Flame119052/tess",
+   "number": 52,
+   "title": "Run our hackbot against the Hackbot-Arena challenges",
+   "labels": [
+    "area:bounty",
+    "kind:idea",
+    "status:inbox",
+    "priority:medium"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T13:20:39Z",
+   "updated_at": "2026-12-09T13:20:39Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
    "key": "disclose/bug-bounty-platforms#72",
    "url": "https://github.com/disclose/bug-bounty-platforms/issues/72",
    "repo": "disclose/bug-bounty-platforms",
@@ -21920,6 +21887,64 @@
    ]
   },
   {
+   "key": "caiotheodoro/titer#3",
+   "url": "https://github.com/caiotheodoro/titer/issues/3",
+   "repo": "caiotheodoro/titer",
+   "number": 3,
+   "title": "Stakes in dollars: name the reader who trusts an endpoint's \"yes, this person is an expert\", and price a wrong yes and a wrong no per 1,000 checks (c1 +10)",
+   "labels": [],
+   "state": "open",
+   "created_at": "2026-12-09T12:28:30Z",
+   "updated_at": "2026-12-09T12:50:37Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": 15000.0,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "caiotheodoro/titer#9",
+   "url": "https://github.com/caiotheodoro/titer/issues/9",
+   "repo": "caiotheodoro/titer",
+   "number": 9,
+   "title": "Docs that cannot drift: bind every README number to an artifact field, generate the stale counts, index the decision log, and correct the red-team headers that disagree with their bodies (c8 +12, c5 +5)",
+   "labels": [],
+   "state": "open",
+   "created_at": "2026-12-09T12:28:40Z",
+   "updated_at": "2026-12-09T12:50:25Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": 9.8,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
    "key": "HCTDIP/corps-jobs#258",
    "url": "https://github.com/HCTDIP/corps-jobs/issues/258",
    "repo": "HCTDIP/corps-jobs",
@@ -21932,6 +21957,38 @@
    "assignees": [],
    "comments": 0,
    "amount_usd": 10.0,
+   "noncash": false,
+   "tier": "label_only",
+   "eligibility": "open",
+   "program": "bounty_amount_body",
+   "sources": [
+    "bounty_amount_body"
+   ],
+   "banned_platform": false,
+   "excluded": true,
+   "enriched": false,
+   "score": 0,
+   "verdict": "rejected",
+   "reasons": [
+    "excluded_repo"
+   ]
+  },
+  {
+   "key": "post-quantum-reserve/core#57",
+   "url": "https://github.com/post-quantum-reserve/core/issues/57",
+   "repo": "post-quantum-reserve/core",
+   "number": 57,
+   "title": "Tracking: Mersenne31 decoders must use from_canonical (ARCHITECTURE.md A5)",
+   "labels": [
+    "enhancement",
+    "rust"
+   ],
+   "state": "open",
+   "created_at": "2026-12-09T12:07:26Z",
+   "updated_at": "2026-12-09T12:18:07Z",
+   "assignees": [],
+   "comments": 0,
+   "amount_usd": null,
    "noncash": false,
    "tier": "label_only",
    "eligibility": "open",
@@ -23544,7 +23601,7 @@
    "banned_platform": false,
    "excluded": false,
    "repo_archived": false,
-   "repo_stars": 10710,
+   "repo_stars": 10711,
    "repo_language": "JavaScript",
    "repo_pushed_at": "2025-08-06T22:28:53Z",
    "repo_created_at": "2025-01-10T21:37:05Z",
