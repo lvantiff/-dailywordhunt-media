@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "word": "DONKEY",
+  "file": "find-donkey-2026-12-12.mp4",
+  "bytes": 351198,
+  "variable": "grid8",
+  "title": "Can You Find DONKEY in 10 Seconds? 🔍 #shorts",
+  "description": "Can you spot the word DONKEY hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "donkey"
+  ],
+  "grid": [
+    "ETOFVQDI",
+    "LCBDCOBK",
+    "ETCANGVV",
+    "HKQKHYPY",
+    "EZEKOXTM",
+    "BYBVGJTJ",
+    "HWYATQGT",
+    "KDOYOUCC"
+  ],
+  "answer_cells": [
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "grid_size": 8,
+  "verified_single_occurrence": true
+}
