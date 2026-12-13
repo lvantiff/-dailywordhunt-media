@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-13",
+  "word": "CANDLE",
+  "file": "find-candle-2026-12-13.mp4",
+  "bytes": 369298,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is CANDLE. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word CANDLE hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "candle"
+  ],
+  "grid": [
+    "LZELNWMHJM",
+    "GGLUSZFFRF",
+    "KPDFRFYNOC",
+    "VRNVKYSRDG",
+    "KRADAKGWCG",
+    "DPCUFOTQOK",
+    "QVPERILGBB",
+    "VYWUOTNEFW",
+    "XIVRTHZASL",
+    "PLTEOHTUYC"
+  ],
+  "answer_cells": [
+    [
+      5,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
