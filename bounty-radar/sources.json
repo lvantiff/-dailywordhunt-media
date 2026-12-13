@@ -409,7 +409,8 @@
     "caiotheodoro/titer",
     "FinesseStudioLab/Trivela",
     "Flame119052/tess",
-    "post-quantum-reserve/core"
+    "post-quantum-reserve/core",
+    "Mantitup-Org/vista"
   ],
   "excluded_owners": [
     "UnsafeLabs",
