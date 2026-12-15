@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-15",
+  "word": "REINDEER",
+  "file": "find-reindeer-2026-12-15.mp4",
+  "bytes": 370500,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is REINDEER. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word REINDEER hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "reindeer"
+  ],
+  "grid": [
+    "UNWKDNNCGQ",
+    "DLXRWJESZJ",
+    "RJBFMSECQF",
+    "ENAZZNQWKA",
+    "ELTIKGLEQF",
+    "DLWBRHHHEC",
+    "NPTRMRVCAK",
+    "IEUVYGLDXC",
+    "EPXCJZFGRM",
+    "RIGGVPECSE"
+  ],
+  "answer_cells": [
+    [
+      9,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
