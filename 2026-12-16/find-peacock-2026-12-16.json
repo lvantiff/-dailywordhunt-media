@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-16",
+  "word": "PEACOCK",
+  "file": "find-peacock-2026-12-16.mp4",
+  "bytes": 346174,
+  "variable": "grid8",
+  "title": "Can You Find PEACOCK in 10 Seconds? 🔍 #shorts",
+  "description": "Can you spot the word PEACOCK hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "peacock"
+  ],
+  "grid": [
+    "YTYHGZDG",
+    "ZUKYRCCI",
+    "NQCFYIAF",
+    "NMOUPRZY",
+    "XJCCLMHY",
+    "GMASMYSZ",
+    "AOEVHBVI",
+    "TLPKIFJE"
+  ],
+  "answer_cells": [
+    [
+      7,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "grid_size": 8,
+  "verified_single_occurrence": true
+}
