@@ -411,7 +411,9 @@
     "Flame119052/tess",
     "post-quantum-reserve/core",
     "Mantitup-Org/vista",
-    "kaustubh76/IntentFi"
+    "kaustubh76/IntentFi",
+    "shelterpawtners/LostPaws",
+    "agentoprimus/agent-economy-index"
   ],
   "excluded_owners": [
     "UnsafeLabs",
@@ -437,7 +439,7 @@
     "ADT-community"
   ],
   "comment_exclusions": "Mirrors revenue/bounty-pipeline/discovery-state.json program_exclusions and team-memory bait verdicts (2026-10-04). Add a repo here only with a written reason in SOURCES.md.",
-  "comment_platforms": "Algora-escrowed bounties (label '\ud83d\udc8e Bounty') are not scanned: Algora's terms ban AI agents (bounty/BOUNTY-FIRST-TIME-RIGHT-CHECKLIST-2026-10-03.md). BountyHub requires human authorship. See SOURCES.md.",
+  "comment_platforms": "Algora-escrowed bounties (label '💎 Bounty') are not scanned: Algora's terms ban AI agents (bounty/BOUNTY-FIRST-TIME-RIGHT-CHECKLIST-2026-10-03.md). BountyHub requires human authorship. See SOURCES.md.",
   "program_discovery": [
     {
       "id": "paid_contributor_terms_file",
