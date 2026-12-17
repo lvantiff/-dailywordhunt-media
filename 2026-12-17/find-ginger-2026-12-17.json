@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-17",
+  "word": "GINGER",
+  "file": "find-ginger-2026-12-17.mp4",
+  "bytes": 345999,
+  "variable": "grid8",
+  "title": "Can You Find GINGER in 10 Seconds? 🔍 #shorts",
+  "description": "Can you spot the word GINGER hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "ginger"
+  ],
+  "grid": [
+    "LNIYNKFA",
+    "VUYSZBNG",
+    "EQGNTVPE",
+    "PLHULTUU",
+    "GINGEROK",
+    "TJMPSGRR",
+    "CBLHCXLR",
+    "HZDHWJTB"
+  ],
+  "answer_cells": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "grid_size": 8,
+  "verified_single_occurrence": true
+}
