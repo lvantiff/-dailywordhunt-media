@@ -413,7 +413,10 @@
     "Mantitup-Org/vista",
     "kaustubh76/IntentFi",
     "shelterpawtners/LostPaws",
-    "agentoprimus/agent-economy-index"
+    "agentoprimus/agent-economy-index",
+    "Arrow-air/dao-gbc",
+    "Haroldwonder/SwiftRemit",
+    "bleu/logos-launchpad"
   ],
   "excluded_owners": [
     "UnsafeLabs",
