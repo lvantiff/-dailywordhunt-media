@@ -416,7 +416,10 @@
     "agentoprimus/agent-economy-index",
     "Arrow-air/dao-gbc",
     "Haroldwonder/SwiftRemit",
-    "bleu/logos-launchpad"
+    "bleu/logos-launchpad",
+    "star-ga/mind",
+    "NoFxAiOS/nofx",
+    "its-not-rocket-science/ananke"
   ],
   "excluded_owners": [
     "UnsafeLabs",
