@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-19",
+  "word": "PELICAN",
+  "file": "find-pelican-2026-12-19.mp4",
+  "bytes": 371573,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is PELICAN. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word PELICAN hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "pelican"
+  ],
+  "grid": [
+    "OAHYLNPYCA",
+    "UQJGDWGXKE",
+    "EBTXSNIKPY",
+    "KRKKJOSCZB",
+    "NAWPYNMJMA",
+    "WTZNACILEP",
+    "TEKVPGGVVP",
+    "JCWZWDMYZE",
+    "MOUQQBSYMF",
+    "LHKZKUZIDR"
+  ],
+  "answer_cells": [
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      3
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
