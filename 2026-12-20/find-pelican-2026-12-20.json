@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-20",
+  "word": "PELICAN",
+  "file": "find-pelican-2026-12-20.mp4",
+  "bytes": 342186,
+  "variable": "grid8",
+  "title": "Can You Find PELICAN in 10 Seconds? 🔍 #shorts",
+  "description": "Can you spot the word PELICAN hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "pelican"
+  ],
+  "grid": [
+    "VKPSUNPH",
+    "QNCMNEMX",
+    "OVXYATRP",
+    "ZJVTCQZQ",
+    "MQNAIGZL",
+    "TSBOLSGL",
+    "FSPNESYF",
+    "SHUJPMQJ"
+  ],
+  "answer_cells": [
+    [
+      7,
+      4
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      1,
+      4
+    ]
+  ],
+  "grid_size": 8,
+  "verified_single_occurrence": true
+}
