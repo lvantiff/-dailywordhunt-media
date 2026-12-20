@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-20",
+  "word": "PANDA",
+  "file": "find-panda-2026-12-20.mp4",
+  "bytes": 371526,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is PANDA. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word PANDA hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "panda"
+  ],
+  "grid": [
+    "PZRLMLYKIH",
+    "HUSNYJTZPO",
+    "ONHAYIBQJU",
+    "DBYDDELMBG",
+    "KMUXHTTMSV",
+    "PDNKCHUVRQ",
+    "QAEYHJPVPA",
+    "TZNSUKVSHS",
+    "WMGDVUJGRU",
+    "NOUZAGYIHF"
+  ],
+  "answer_cells": [
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      9,
+      4
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
