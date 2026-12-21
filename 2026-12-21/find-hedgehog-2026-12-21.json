@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-21",
+  "word": "HEDGEHOG",
+  "file": "find-hedgehog-2026-12-21.mp4",
+  "bytes": 349921,
+  "variable": "grid8",
+  "title": "Can You Find HEDGEHOG in 10 Seconds? 🔍 #shorts",
+  "description": "Can you spot the word HEDGEHOG hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "hedgehog"
+  ],
+  "grid": [
+    "GOHEGDEH",
+    "YWUOFDRK",
+    "XBJHJGKA",
+    "ATERAXVQ",
+    "ZFCGBVPW",
+    "IXVJXSLE",
+    "UTADBFVO",
+    "FZQSUQRH"
+  ],
+  "answer_cells": [
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "grid_size": 8,
+  "verified_single_occurrence": true
+}
