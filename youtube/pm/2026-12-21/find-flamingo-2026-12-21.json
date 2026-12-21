@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-21",
+  "word": "FLAMINGO",
+  "file": "find-flamingo-2026-12-21.mp4",
+  "bytes": 375036,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is FLAMINGO. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word FLAMINGO hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "flamingo"
+  ],
+  "grid": [
+    "UFLWLFUKTZ",
+    "XGHIGLWXAW",
+    "ECVVMAQKSG",
+    "FXFLKMKEHR",
+    "VSRCJINCWG",
+    "SOBGPNBFAX",
+    "KBAXWGZAHF",
+    "DYEZWOTLZI",
+    "AZMIQLZUOO",
+    "AQETDHKFAL"
+  ],
+  "answer_cells": [
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      7,
+      5
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
