@@ -1,68 +1,67 @@
-# Bounty radar digest 2026-12-21 19:50Z
+# Bounty radar digest 2026-12-22 17:36Z
 
 Discovery only. A listing here is not a claim, a submission or money. Deep-review items still need the submission gate (sponsor terms, claim rules, competing PRs, payout path) before anyone works them.
 
-Candidates: 810. New this run: 316. API calls: 345.
+Candidates: 839. New this run: 250. API calls: 314.
 
-## Deep Review (1)
+## Deep Review (0)
 
-- 71 | [Neurowealth/NeuroWealth-Smartcontract#1371](https://github.com/Neurowealth/NeuroWealth-Smartcontract/issues/1371) | $50000 | label_only | open PRs 0, claims 0 **NEW**  
-  Private vulnerability reporting is unavailable
+None.
 
-## Watch (31)
+## Watch (32)
 
-- 69 | [NickAltstein/infini#21](https://github.com/NickAltstein/infini/issues/21) | $500 | label_only | open PRs ?, claims ? **NEW**  
-  Mastra adapter — which conformance target and bounty apply?
-- 69 | [NickAltstein/infini#18](https://github.com/NickAltstein/infini/issues/18) | $500 | label_only | open PRs ?, claims ? **NEW**  
-  AutoGen adapter — $500 bounty availability and acceptance criteria
-- 66 | [NickAltstein/infini#56](https://github.com/NickAltstein/infini/issues/56) | $200 | label_only | open PRs ?, claims ? **NEW**  
-  Bounty claim check: which slots are still unclaimed, and PayPal payout to China?
-- 66 | [NickAltstein/infini#60](https://github.com/NickAltstein/infini/issues/60) | $200 | label_only | open PRs ?, claims ? **NEW**  
-  [BOUNTY $200] Proposal: First Enterprise Loopfile — vendor access review, approval requested before building
-- 66 | [NickAltstein/infini#38](https://github.com/NickAltstein/infini/issues/38) | $250 | label_only | open PRs ?, claims ? **NEW**  
-  Are the $250 Hermes and OpenClaw live execution bounties still open to new contributors?
-- 62 | [XHToken/spark-ace-harness#7](https://github.com/XHToken/spark-ace-harness/issues/7) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛
-- 62 | [Directcode2/floky-board#114](https://github.com/Directcode2/floky-board/issues/114) | $100 | label_only | open PRs ?, claims ?  
-  [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastO
-- 62 | [urllib3/urllib3#5461](https://github.com/urllib3/urllib3/issues/5461) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  Proposal question — small paid task for a new contributor, AI assistance disclosed
-- 62 | [runbox/runbox7#2057](https://github.com/runbox/runbox7/issues/2057) | $150 | label_only | open PRs ?, claims ? **NEW**  
-  Reply all: adds my own address when its case differs, drops CC when To is empty, and repeats recipients
-- 62 | [runbox/runbox7#2056](https://github.com/runbox/runbox7/issues/2056) | $150 | label_only | open PRs ?, claims ? **NEW**  
-  Calendar: renaming a last-Friday series changes it to every Friday (BYDAY=-1FR → FR)
-- 62 | [runbox/runbox7#2049](https://github.com/runbox/runbox7/issues/2049) | $150 | label_only | open PRs ?, claims ? **NEW**  
-  Contacts: Adding a category on vCard import drops values from later CATEGORIES lines
-- 60 | [Presago-Labs/presago#158](https://github.com/Presago-Labs/presago/issues/158) | $535 | label_only | open PRs ?, claims ? **NEW**  
-  Bounty Payment Status Request — 7 Merged PRs ($535) — @penielgold-hub
-- 58 | [Seeed-Studio/wiki-documents#5830](https://github.com/Seeed-Studio/wiki-documents/issues/5830) | amount unknown | sponsor_program | open PRs 0, claims 0  
+- 66 | [hashgraph/guardian#7681](https://github.com/hashgraph/guardian/issues/7681) | $250 | label_only | open PRs ?, claims ? **NEW**  
+  [BOUNTY PROPOSAL] Hindi documentation guide: Guardian policies and VC issuance walkthrough
+- 62 | [firecrawl/firecrawl#6574](https://github.com/firecrawl/firecrawl/issues/6574) | $100 | label_only | open PRs ?, claims ? **NEW**  
+  [BOUNTY][Docs] Traditional Chinese README (README.zh-TW.md) — US$100 proposal
+- 62 | [akash-network/website#1492](https://github.com/akash-network/website/issues/1492) | $100 | label_only | open PRs ?, claims ? **NEW**  
+  [BOUNTY][Docs] Traditional Chinese (zh-TW) deployment getting-started guide — US$100 proposal
+- 62 | [kyegomez/swarms#4578](https://github.com/kyegomez/swarms/issues/4578) | $150 | label_only | open PRs ?, claims ? **NEW**  
+  [BOUNTY][Docs] Traditional Chinese (zh-TW) quickstart vertical — US$150 proposal (Platinum tier)
+- 62 | [vivirony955/ShopVerse#16](https://github.com/vivirony955/ShopVerse/issues/16) | $100 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty proposal: Persian localization and RTL support for the cart and storefront plugins
+- 57 | [D2-Xode/xode-wiki-site#4](https://github.com/D2-Xode/xode-wiki-site/issues/4) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [Bounty Proposal] Vietnamese (VI) translation of XODE Wiki Introduction & Network Basics ($50 USDT/USDC)
+- 57 | [vivirony955/ShopVerse#25](https://github.com/vivirony955/ShopVerse/issues/25) | $75 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty inquiry for a Simplified Chinese (zh-CN) cart dictionary and regression tests
+- 57 | [vivirony955/ShopVerse#18](https://github.com/vivirony955/ShopVerse/issues/18) | $98 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty proposal for shopverse-migrate — keep both variants with current Shopify CSV headers
+- 57 | [vivirony955/ShopVerse#19](https://github.com/vivirony955/ShopVerse/issues/19) | $95 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty inquiry: preserve WooCommerce variations when Parent is a SKU
+- 57 | [vivirony955/ShopVerse#22](https://github.com/vivirony955/ShopVerse/issues/22) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty proposal: Improve frontend SDK localization documentation and testing
+- 57 | [firecrawl/firecrawl#6576](https://github.com/firecrawl/firecrawl/issues/6576) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  Proposal: Indonesian (Bahasa Indonesia) README translation (README.id.md)
+- 55 | [Seeed-Studio/wiki-documents#5830](https://github.com/Seeed-Studio/wiki-documents/issues/5830) | amount unknown | sponsor_program | open PRs 0, claims 0  
   Update XIAO nRF54L15 Matter tutorial: nRF Connect SDK v3.0.2 is outdated (current: v3.4.1 LTS)
-- 57 | [Directcode2/floky-board#111](https://github.com/Directcode2/floky-board/issues/111) | $50 | label_only | open PRs ?, claims ?  
-  [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit
-- 57 | [gbdev/pandocs#728](https://github.com/gbdev/pandocs/issues/728) | $50 | label_only | open PRs ?, claims ? **NEW**  
-  Bounty inquiry — $50 documentation task available to assign?
-- 57 | [bondprobe/bondprobe#61](https://github.com/bondprobe/bondprobe/issues/61) | $50 | label_only | open PRs ?, claims ? **NEW**  
-  Proposal: PydanticAI pre-pay check example with offline fixtures (50 USDC)
-- 53 | [capofficial/client#14](https://github.com/capofficial/client/issues/14) | $150 | label_only | open PRs ?, claims ?  
-  Export trading history
-- 53 | [flowdriveai/flowpilot#46](https://github.com/flowdriveai/flowpilot/issues/46) | $100 | label_only | open PRs ?, claims ?  
-  BOUNTY $100: Research about usb host mode on android and reasons and fix for why `missed cycles` happen.
-- 52 | [sourcey/startup-credits#1273](https://github.com/sourcey/startup-credits/issues/1273) | $10000 | label_only | open PRs 0, claims 0 **NEW**  
-  Missing record: Monoscope Startup Program
+- 53 | [kyegomez/swarms#4486](https://github.com/kyegomez/swarms/issues/4486) | $20 | label_only | open PRs ?, claims ?  
+  [DOCS][BaseTool][Review a tested replay-safe local tool guide for the bounty program]
+- 53 | [vivirony955/ShopVerse#27](https://github.com/vivirony955/ShopVerse/issues/27) | $25 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty proposal ($25 USD) — prevent duplicate price-alert requests and show retry feedback
+- 53 | [vivirony955/ShopVerse#26](https://github.com/vivirony955/ShopVerse/issues/26) | $20 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty proposal ($20 USD): Hong Kong Traditional Chinese price alerts
+- 53 | [vivirony955/ShopVerse#17](https://github.com/vivirony955/ShopVerse/issues/17) | $20 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty proposal: Simplified Chinese (zh-CN) for the price alert widget
+- 53 | [vivirony955/ShopVerse#24](https://github.com/vivirony955/ShopVerse/issues/24) | $35 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty proposal: Vietnamese (vi) localization dictionary for storefront & cart plugins ($35 USDC)
+- 53 | [vivirony955/ShopVerse#21](https://github.com/vivirony955/ShopVerse/issues/21) | $25 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty proposal: avoid empty WooCommerce slugs and fallback SKUs for Chinese product names
+- 53 | [vivirony955/ShopVerse#20](https://github.com/vivirony955/ShopVerse/issues/20) | $45 | label_only | open PRs ?, claims ? **NEW**  
+  Bounty proposal: catch an unclosed CSV field before shopverse-migrate writes output
+- 53 | [kyegomez/swarms#4580](https://github.com/kyegomez/swarms/issues/4580) | $20 | label_only | open PRs ?, claims ? **NEW**  
+  [DOCS][quickstart][Propose Bahasa Indonesia Introduction and Quickstart translation guide]
+- 53 | [sushobhith/harbormaster#27](https://github.com/sushobhith/harbormaster/issues/27) | $9 | label_only | open PRs ?, claims ? **NEW**  
+  The terrain legend should fit on one line on a phone.
+- 48 | [liquid-labs/policy-vendors-google#2](https://github.com/liquid-labs/policy-vendors-google/issues/2) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  Create Google Workspace user management documentation
 - 48 | [weilixiong/TentOfTrials#1](https://github.com/weilixiong/TentOfTrials/issues/1) | $50 | label_only | open PRs ?, claims ?  
   [$50 BOUNTY] [Python] Add cross-platform health check fallbacks
-- 48 | [Directcode2/floky-board#113](https://github.com/Directcode2/floky-board/issues/113) | $2000 | label_only | open PRs 1, claims 0  
-  [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness
 - 48 | [jomaaabbe78-spec/bookningsapp#1](https://github.com/jomaaabbe78-spec/bookningsapp/issues/1) | $50 | label_only | open PRs ?, claims ?  
   [TEST BOUNTY] Fix typo in README
-- 47 | [FreeCAD/FPA-grant-proposals#132](https://github.com/FreeCAD/FPA-grant-proposals/issues/132) | $27 | label_only | open PRs ?, claims ?  
-  Time Commitment Grant Proposal — Python interface documentation + automated testing for FreeCAD
 - 45 | [commaai/opendbc#2017](https://github.com/commaai/opendbc/issues/2017) | $3000 | platform_escrow | open PRs 3, claims 0  
   [$3000 bounty] BYD port
-- 44 | [jackjin1997/TentOfTrials#3](https://github.com/jackjin1997/TentOfTrials/issues/3) | $30 | label_only | open PRs ?, claims ?  
-  [$30 BOUNTY] [Python] Add build diagnostic metadata tests
 
-## Program leads (19): repos whose docs describe a paid program, not yet reviewed
+## Program leads (20): repos whose docs describe a paid program, not yet reviewed
 
 - [corsairdev/corsair](https://github.com/corsairdev/corsair) | docs/plugins/dub/api/bounties.mdx | via bounties_md
 - [facebookincubator/Battery-Metrics](https://github.com/facebookincubator/Battery-Metrics) | CONTRIBUTING.md | via contrib_bounty_program
@@ -77,6 +76,7 @@ Candidates: 810. New this run: 316. API calls: 345.
 - [facebookresearch/scenescript](https://github.com/facebookresearch/scenescript) | CONTRIBUTING.md | via contrib_bounty_program
 - [facebookresearch/schedule_free](https://github.com/facebookresearch/schedule_free) | CONTRIBUTING.md | via contrib_bounty_program
 - [fbsamples/audience-network](https://github.com/fbsamples/audience-network) | CONTRIBUTING.md | via contrib_bounty_program
+- [jj-vcs/jj](https://github.com/jj-vcs/jj) | docs/contributing.mdx | via contrib_paid_contributor
 - [meta-llama/synthetic-data-kit](https://github.com/meta-llama/synthetic-data-kit) | CONTRIBUTING.md | via contrib_bounty_program
 - [meta/fbjs](https://github.com/meta/fbjs) | CONTRIBUTING.md | via contrib_bounty_program
 - [meta/litho](https://github.com/meta/litho) | CONTRIBUTING.md | via contrib_bounty_program
@@ -86,13 +86,13 @@ Candidates: 810. New this run: 316. API calls: 345.
 
 ## Rejections by gate
 
-- aggregator_mirror_or_grant: 281
-- excluded_repo: 216
-- platform_bans_ai_agents: 40
-- noncash_reward: 30
-- already_solved: 13
+- excluded_repo: 261
+- aggregator_mirror_or_grant: 226
+- platform_bans_ai_agents: 39
+- noncash_reward: 28
 - assigned_to_other: 12
-- meta_or_agent_experiment: 3
+- already_solved: 11
+- meta_or_agent_experiment: 8
 
 ## Source coverage
 
@@ -107,17 +107,15 @@ Candidates: 810. New this run: 316. API calls: 345.
 - funded_label_copycats: total 0, retrieved 0, complete True
 - copycat_open_bounty_label: total 0, retrieved 0, complete True
 - size_bounty_labels: total 8, retrieved 8, complete True
-- paid_contributor_program_text: total 12, retrieved 12, complete True
-- generic_bounty_label: total 402, retrieved 289, complete False
-- bounty_dollar_title: total 1185, retrieved 299, complete False
-- bounty_amount_body: total 4045, retrieved 300, complete False
+- paid_contributor_program_text: total 11, retrieved 11, complete True
+- generic_bounty_label: total 437, retrieved 300, complete False
+- bounty_dollar_title: total 1235, retrieved 300, complete False
+- bounty_amount_body: total 4168, retrieved 300, complete False
 - opire_reward_comment: total 70, retrieved 70, complete True
 
 ## Errors
 
-- {"url": "https://api.github.com/search/code?q=filename%3ABOUNTIES.md&per_page=50", "status": 429}
-- {"url": "https://api.github.com/search/code?q=%22bounty+program%22+filename%3ACONTRIBUTING.md&per_page=50", "status": 429}
-- {"url": "https://api.github.com/search/code?q=%22paid+contributor%22+filename%3ACONTRIBUTING.md&per_page=50", "status": 429}
-- {"url": "https://api.github.com/search/code?q=%22paid+contributor%22+filename%3ACONTRIBUTING.md&per_page=50", "status": 429}
 - {"url": "https://api.github.com/search/code?q=%22funded+issue%22+filename%3ACONTRIBUTING.md&per_page=50", "status": 429}
 - {"url": "https://api.github.com/search/code?q=%22funded+issue%22+filename%3ACONTRIBUTING.md&per_page=50", "status": 429}
+- {"url": "https://api.github.com/search/code?q=Tremendous+payout+bounty+filename%3ACONTRIBUTING.md&per_page=50", "status": 429}
+- {"url": "https://api.github.com/search/code?q=Tremendous+payout+bounty+filename%3ACONTRIBUTING.md&per_page=50", "status": 429}
