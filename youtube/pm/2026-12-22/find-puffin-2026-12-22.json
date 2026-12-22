@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-22",
+  "word": "PUFFIN",
+  "file": "find-puffin-2026-12-22.mp4",
+  "bytes": 365193,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is PUFFIN. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word PUFFIN hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "puffin"
+  ],
+  "grid": [
+    "EJSIBADIOP",
+    "BZMAHUFLMX",
+    "SAZSSPVZFD",
+    "EANJRMPTFR",
+    "EQMNXUSNFM",
+    "SGUYFBMTAF",
+    "THVFYCKLTV",
+    "MFIIQKWWJE",
+    "ZNLBJSPOAZ",
+    "ESMTVXLFXE"
+  ],
+  "answer_cells": [
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      8,
+      1
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
