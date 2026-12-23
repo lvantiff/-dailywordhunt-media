@@ -424,7 +424,11 @@
     "NickAltstein/infini",
     "Presago-Labs/presago",
     "XHToken/spark-ace-harness",
-    "Neurowealth/NeuroWealth-Smartcontract"
+    "Neurowealth/NeuroWealth-Smartcontract",
+    "vivirony955/ShopVerse",
+    "relayhop/sn-monetization-runtime",
+    "decentralpark1/optgrove",
+    "dmarzzz/argleaf"
   ],
   "excluded_owners": [
     "UnsafeLabs",
