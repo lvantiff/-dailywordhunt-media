@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-24",
+  "word": "SLEIGH",
+  "file": "find-sleigh-2026-12-24.mp4",
+  "bytes": 344771,
+  "variable": "grid8",
+  "title": "Can You Find SLEIGH in 10 Seconds? 🔍 #shorts",
+  "description": "Can you spot the word SLEIGH hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "sleigh"
+  ],
+  "grid": [
+    "SSFIHIVB",
+    "KLZSRNLF",
+    "PTEFPPSS",
+    "PUSINXHP",
+    "PHCHGMNY",
+    "AHDKQHTO",
+    "IEODQZTP",
+    "EAJHYQLV"
+  ],
+  "answer_cells": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "grid_size": 8,
+  "verified_single_occurrence": true
+}
