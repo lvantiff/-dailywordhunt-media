@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-25",
+  "word": "RACCOON",
+  "file": "find-raccoon-2026-12-25.mp4",
+  "bytes": 380451,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is RACCOON. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word RACCOON hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "raccoon"
+  ],
+  "grid": [
+    "DJNMBSNVPL",
+    "KVLVFAXMTY",
+    "BVOFVHDAPO",
+    "ETBYYYAVHS",
+    "MFHHHUMOEK",
+    "QBLGJTHAFB",
+    "BGDQECIWQP",
+    "UETRACCOON",
+    "KVXAOMZZSG",
+    "QKVSHHYOKO"
+  ],
+  "answer_cells": [
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      7,
+      9
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
