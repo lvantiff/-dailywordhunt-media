@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-26",
+  "word": "MEERKAT",
+  "file": "find-meerkat-2026-12-26.mp4",
+  "bytes": 376130,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is MEERKAT. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word MEERKAT hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "meerkat"
+  ],
+  "grid": [
+    "BYGWEFHDCW",
+    "ZYKLPXECWM",
+    "PNTYPWHRWE",
+    "VYLYTHWHTE",
+    "AMRMBZJESR",
+    "NOYHQAMJAK",
+    "DZXTGGPIVA",
+    "XVJQTOOGKT",
+    "TROQUQMNXF",
+    "RDCCZVJVBC"
+  ],
+  "answer_cells": [
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      7,
+      9
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
