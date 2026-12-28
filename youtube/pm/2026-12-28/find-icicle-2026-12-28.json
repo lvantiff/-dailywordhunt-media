@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-28",
+  "word": "ICICLE",
+  "file": "find-icicle-2026-12-28.mp4",
+  "bytes": 369924,
+  "variable": "brand_badge+hook_daily",
+  "title": "Today's Word Is ICICLE. Find It in 10 Seconds 🔍 #shorts",
+  "description": "Can you spot the word ICICLE hidden in the grid before the timer runs out? Comment your time! A new word search puzzle every day. #wordsearch #puzzle #brainteaser",
+  "tags": [
+    "word search",
+    "find the word",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "icicle"
+  ],
+  "grid": [
+    "YLHBOUBRWG",
+    "MAUSLDAQPY",
+    "NMSNIZWATI",
+    "SGWOEJLKOK",
+    "QKZYSLFWNV",
+    "NEGQNVCPPM",
+    "OHKXKBFINP",
+    "FLBISCCOCY",
+    "TYTLTCEYHI",
+    "FEMJTAHDRN"
+  ],
+  "answer_cells": [
+    [
+      8,
+      9
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "grid_size": 10,
+  "verified_single_occurrence": true
+}
