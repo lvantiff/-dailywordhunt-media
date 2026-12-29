@@ -1,68 +1,88 @@
-# Bounty radar digest 2026-12-28 20:52Z
+# Bounty radar digest 2026-12-29 18:07Z
 
 Discovery only. A listing here is not a claim, a submission or money. Deep-review items still need the submission gate (sponsor terms, claim rules, competing PRs, payout path) before anyone works them.
 
-Candidates: 767. New this run: 309. API calls: 348.
+Candidates: 606. New this run: 340. API calls: 437.
 
-## Deep Review (2)
+## Deep Review (12)
 
-- 64 | [UniflexAI/tinynav#294](https://github.com/UniflexAI/tinynav/issues/294) | $200 | label_only | open PRs 0, claims 0  
-  INT8 bounty scope: Jetson evaluation and acceptance criteria
-- 61 | [remtion/payout-skip-index#32](https://github.com/remtion/payout-skip-index/issues/32) | $9612 | label_only | open PRs 0, claims 0 **NEW**  
-  [PAYOUT][Taskmarket] 275 USDC transfers out of the Base Diamond = 125.70 USDC to 242 addresses (157/157 tx 0x1) · API st
-
-## Watch (76)
-
-- 62 | [activepieces/activepieces#18629](https://github.com/activepieces/activepieces/issues/18629) | $100 | label_only | open PRs ?, claims ?  
-  [Bounty Proposal][i18n] Thai (th) translation pack — US$100
-- 62 | [titantf/titan#4838](https://github.com/titantf/titan/issues/4838) | $110 | label_only | open PRs ?, claims ? **NEW**  
-  Contract designer: "Untitled bounty", and the pay button writes $110.00 credits
-- 62 | [firecrawl/firecrawl#6762](https://github.com/firecrawl/firecrawl/issues/6762) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  [Bounty Proposal $100] Go SDK: large-PDF scrapes fail where JS/Python succeed — port processing_continues auto-resume
-- 62 | [firecrawl/firecrawl#6761](https://github.com/firecrawl/firecrawl/issues/6761) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  [Bounty Proposal $100] Go SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/go-sdk/examples)
-- 62 | [firecrawl/firecrawl#6758](https://github.com/firecrawl/firecrawl/issues/6758) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  [Bounty Proposal $100] TypeScript example: turn any blog into an RSS feed with map + scrape
-- 62 | [firecrawl/firecrawl#6749](https://github.com/firecrawl/firecrawl/issues/6749) | $100 | label_only | open PRs ?, claims ? **NEW**  
+- 76 | [hummingbot/hummingbot#8695](https://github.com/hummingbot/hummingbot/issues/8695) | $200 | label_only | open PRs 0, claims 0 **NEW**  
+  [Bounty Proposal] Candle/backtest data-integrity QA harness — $200
+- 76 | [urllib3/urllib3#5536](https://github.com/urllib3/urllib3/issues/5536) | $300 | label_only | open PRs 0, claims 0 **NEW**  
+  [Bounty Proposal] Advanced cookbook: resilient document fetching with streaming, timeouts, retries and pool sizing, US$3
+- 72 | [firecrawl/firecrawl#6798](https://github.com/firecrawl/firecrawl/issues/6798) | $100 | label_only | open PRs 0, claims 0 **NEW**  
+  [Bounty proposal: $100 USD] Python example: llms.txt consistency checker using Firecrawl Map
+- 72 | [webdriverio/webdriverio#16720](https://github.com/webdriverio/webdriverio/issues/16720) | $100 | label_only | open PRs 0, claims 0 **NEW**  
+  [Bounty Proposal][Docs] Arabic (ar) README (README.ar.md) — US$100
+- 72 | [firecrawl/firecrawl#6791](https://github.com/firecrawl/firecrawl/issues/6791) | $100 | label_only | open PRs 0, claims 0 **NEW**  
+  [Bounty Proposal $100] TypeScript example: extract job listings from a careers page into structured JSON
+- 72 | [firecrawl/firecrawl#6772](https://github.com/firecrawl/firecrawl/issues/6772) | $100 | label_only | open PRs 0, claims 0 **NEW**  
+  [Bounty Proposal $100] Python example: help-center FAQ pages to a validated Q&A JSONL dataset
+- 72 | [firecrawl/firecrawl#6783](https://github.com/firecrawl/firecrawl/issues/6783) | $100 | label_only | open PRs 0, claims 0 **NEW**  
+  [Bounty Proposal $100] TypeScript example: turn an events page into a subscribable .ics calendar
+- 72 | [firecrawl/firecrawl#6770](https://github.com/firecrawl/firecrawl/issues/6770) | $100 | label_only | open PRs 0, claims 0 **NEW**  
+  [BOUNTY][Docs] Urdu (ur) README (README.ur.md) — US$100 proposal
+- 72 | [firecrawl/firecrawl#6769](https://github.com/firecrawl/firecrawl/issues/6769) | $100 | label_only | open PRs 0, claims 0 **NEW**  
+  [BOUNTY][Docs] French (fr) README (README.fr.md) — US$100 proposal
+- 61 | [SaeedSheikhAmiri/amazon-zero-capital-agent#17](https://github.com/SaeedSheikhAmiri/amazon-zero-capital-agent/issues/17) | $8000 | label_only | open PRs 0, claims 0 **NEW**  
+  Data collection: 20-niche dataset, autocomplete demand, 30 Reddit evidence items, $8k/week decision matrix (niche decisi
+- 60 | [firecrawl/firecrawl#6749](https://github.com/firecrawl/firecrawl/issues/6749) | $100 | label_only | open PRs 0, claims 0  
   [Bounty Proposal $100] Python example: batch scrape a URL list into SQLite with dedupe and a retry ledger
-- 62 | [langflow-ai/langflow#17308](https://github.com/langflow-ai/langflow/issues/17308) | $100 | label_only | open PRs ?, claims ?  
-  [Bounty proposal] Persian (fa) translation + RTL check
-- 62 | [langflow-ai/langflow#17306](https://github.com/langflow-ai/langflow/issues/17306) | $100 | label_only | open PRs ?, claims ?  
-  [Bounty Proposal][i18n] Vietnamese (vi) language pack — $100
-- 62 | [remotion-dev/remotion#15009](https://github.com/remotion-dev/remotion/issues/15009) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README — US$100
-- 62 | [firecrawl/firecrawl#6760](https://github.com/firecrawl/firecrawl/issues/6760) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  [BOUNTY][Docs] Hindi (hi) Python SDK README + SELF_HOST guide — US$100 proposal
-- 62 | [mem0ai/mem0#8469](https://github.com/mem0ai/mem0/issues/8469) | $100 | label_only | open PRs ?, claims ?  
-  [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide — US$100
-- 62 | [firecrawl/firecrawl#6750](https://github.com/firecrawl/firecrawl/issues/6750) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  [BOUNTY][Docs] Indonesian (id) Python SDK guide (apps/python-sdk/README.id.md) — US$100 proposal
-- 62 | [urllib3/urllib3#5532](https://github.com/urllib3/urllib3/issues/5532) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  [Bounty proposal] Indonesian (id) contributing guide (docs/contributing.id.rst) — $100
-- 62 | [rollup/rollup#6846](https://github.com/rollup/rollup/issues/6846) | $100 | label_only | open PRs ?, claims ? **NEW**  
-  [Bounty Proposal][Docs] Simplified Chinese (zh-CN) contributing guide (CONTRIBUTING.zh-CN.md) — US$100
-- 62 | [akash-network/website#1501](https://github.com/akash-network/website/issues/1501) | $100 | label_only | open PRs ?, claims ?  
-  [Bounty Proposal $100] Beginner guide: deploy your first Python API on Akash Console
-- 62 | [Arrow-air/website#289](https://github.com/Arrow-air/website/issues/289) | $100 | label_only | open PRs ?, claims ?  
-  [Bounty Proposal 100 USDC] Beginner guide: Your first Arrow bounty in 20 minutes
-- 62 | [daytona/guides#143](https://github.com/daytona/guides/issues/143) | $100 | label_only | open PRs ?, claims ?  
-  [Bounty proposal $100] Python guide: CrewAI agent with code execution in a Daytona sandbox
-- 62 | [lastmile-ai/mcp-agent#880](https://github.com/lastmile-ai/mcp-agent/issues/880) | $150 | label_only | open PRs ?, claims ?  
+- 60 | [firecrawl/firecrawl#6761](https://github.com/firecrawl/firecrawl/issues/6761) | $100 | label_only | open PRs 0, claims 0  
+  [Bounty Proposal $100] Go SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/go-sdk/examples)
+
+## Watch (59)
+
+- 58 | [lastmile-ai/mcp-agent#880](https://github.com/lastmile-ai/mcp-agent/issues/880) | $150 | label_only | open PRs 0, claims 0  
   [Writer/Bounty Proposal $150] Beginner tutorial + video: your first MCP agent in 20 minutes (Python)
-- 57 | [shanalikhan/code-settings-sync#413](https://github.com/shanalikhan/code-settings-sync/issues/413) | $200 | label_only | open PRs ?, claims ?  
-  Suggestion: Allow upload to repository
-- 57 | [firecrawl/firecrawl#6767](https://github.com/firecrawl/firecrawl/issues/6767) | $50 | label_only | open PRs ?, claims ? **NEW**  
-  [BOUNTY][Docs] Indonesian (id) Rust SDK README (apps/rust-sdk/README.id.md) - US$50 proposal
-- 57 | [mem0ai/mem0#8478](https://github.com/mem0ai/mem0/issues/8478) | $60 | label_only | open PRs ?, claims ? **NEW**  
-  [Bounty Proposal] Example: bulk import/export memories via JSONL with resume — US$60
-- 57 | [yuzzihe/tongxin-hotel-lock-integration#7](https://github.com/yuzzihe/tongxin-hotel-lock-integration/issues/7) | $80 | label_only | open PRs ?, claims ? **NEW**  
+- 57 | [firecrawl/firecrawl#6730](https://github.com/firecrawl/firecrawl/issues/6730) | $50 | label_only | open PRs ?, claims ?  
+  [Bounty Proposal][Docs] Vietnamese (vi) Rust SDK README (apps/rust-sdk/README.vi.md) — US$50
+- 57 | [firecrawl/firecrawl#6753](https://github.com/firecrawl/firecrawl/issues/6753) | $50 | label_only | open PRs ?, claims ?  
+  [BOUNTY][Docs] Indonesian (id) JS SDK README (apps/js-sdk/firecrawl/README.id.md) — US$50 proposal
+- 57 | [obsidianmd/obsidian-skills#185](https://github.com/obsidianmd/obsidian-skills/issues/185) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $50 USDC
+- 57 | [yuzzihe/tongxin-hotel-lock-integration#6](https://github.com/yuzzihe/tongxin-hotel-lock-integration/issues/6) | $50 | label_only | open PRs ?, claims ?  
+  [$50 bounty] Kamra + Tongxin: extend a guest card for a stay
+- 57 | [calcom/cal.diy#30838](https://github.com/calcom/cal.diy/issues/30838) | $75 | label_only | open PRs ?, claims ? **NEW**  
+  [Bounty Proposal][Docs] Simplified Chinese README — US$75
+- 57 | [yuzzihe/tongxin-hotel-lock-integration#7](https://github.com/yuzzihe/tongxin-hotel-lock-integration/issues/7) | $80 | label_only | open PRs ?, claims ?  
   [$80 bounty] Kamra + Tongxin: checkout and card return integration
 - 57 | [CapSoftware/Cap#6504](https://github.com/CapSoftware/Cap/issues/6504) | $75 | label_only | open PRs ?, claims ?  
   [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide — US$75
-- 57 | [langflow-ai/langflow#17344](https://github.com/langflow-ai/langflow/issues/17344) | $50 | label_only | open PRs ?, claims ? **NEW**  
+- 57 | [jiayaoqijia/cryptoskill#98](https://github.com/jiayaoqijia/cryptoskill/issues/98) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [BOUNTY][Docs] Simplified Chinese (zh-CN) README for CryptoSkill — US$50 proposal
+- 57 | [firecrawl/firecrawl#6694](https://github.com/firecrawl/firecrawl/issues/6694) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [Bounty Proposal][Docs] Simplified Chinese (zh-CN) Rust SDK README (apps/rust-sdk/README.zh-CN.md) — US$50
+- 57 | [lastmile-ai/mcp-agent#896](https://github.com/lastmile-ai/mcp-agent/issues/896) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [BOUNTY][Docs] Arabic (ar) README + hello-world example — US$50 USDC proposal
+- 57 | [browser-use/browser-use#6875](https://github.com/browser-use/browser-use/issues/6875) | $60 | label_only | open PRs ?, claims ? **NEW**  
+  [BOUNTY][Docs] Arabic (ar) README translation: README.ar.md — US$60 proposal
+- 57 | [Arrow-air/website#337](https://github.com/Arrow-air/website/issues/337) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [Bounty Proposal][Engineering] Bounty-form preflight validator: catch dropped/malformed bounties before sync — 50 USDC
+- 57 | [firecrawl/firecrawl#6775](https://github.com/firecrawl/firecrawl/issues/6775) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [Bounty Proposal][Docs] Bengali (bn) README + Python SDK guide, US$50
+- 57 | [firecrawl/firecrawl#6748](https://github.com/firecrawl/firecrawl/issues/6748) | $50 | label_only | open PRs ?, claims ?  
+  [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CLI README — US$50
+- 57 | [CapSoftware/Cap#6570](https://github.com/CapSoftware/Cap/issues/6570) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CLI README (apps/cli/README.zh-CN.md) — US$50
+- 57 | [langflow-ai/langflow#17344](https://github.com/langflow-ai/langflow/issues/17344) | $50 | label_only | open PRs ?, claims ?  
   [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$50
-- 57 | [BerriAI/litellm#62059](https://github.com/BerriAI/litellm/issues/62059) | $75 | label_only | open PRs ?, claims ? **NEW**  
-  [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README — US$75
+- 57 | [Eskyee/agentbot-opensource#338](https://github.com/Eskyee/agentbot-opensource/issues/338) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [BOUNTY][Docs] Arabic (ar) README translation: README.ar.md — US$50 proposal
+- 57 | [tscircuit/tscircuit#6867](https://github.com/tscircuit/tscircuit/issues/6867) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [BOUNTY][Docs] Arabic (ar) README translation: README.ar.md — US$50 proposal
+- 57 | [browser-use/browser-use#6874](https://github.com/browser-use/browser-use/issues/6874) | $60 | label_only | open PRs ?, claims ? **NEW**  
+  [Bounty Proposal][Docs] Indonesian (id) README translation (README.id.md)
+- 57 | [bondprobe/bondprobe#114](https://github.com/bondprobe/bondprobe/issues/114) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  Proposal: Pydantic AI pre-pay check example with offline fixtures (50 USDC)
+- 57 | [cxlinux-ai/cx-distro#128](https://github.com/cxlinux-ai/cx-distro/issues/128) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  make test reports success without running the offline suites
+- 57 | [hlorus/CAD_Sketcher#815](https://github.com/hlorus/CAD_Sketcher/issues/815) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  [BUG] Miles and Thou raise TypeError when formatting distance labels
+- 57 | [cxlinux-ai/cx-distro#123](https://github.com/cxlinux-ai/cx-distro/issues/123) | $50 | label_only | open PRs ?, claims ? **NEW**  
+  Inventory migration replaces explicitly requested nscd with unscd on Debian 13
+- 56 | [langflow-ai/langflow#17306](https://github.com/langflow-ai/langflow/issues/17306) | $100 | label_only | open PRs 1, claims 0  
+  [Bounty Proposal][i18n] Vietnamese (vi) language pack — $100
 
 ## Program leads (0): repos whose docs describe a paid program, not yet reviewed
 
@@ -70,12 +90,12 @@ None.
 
 ## Rejections by gate
 
-- aggregator_mirror_or_grant: 255
-- excluded_repo: 165
-- noncash_reward: 22
-- platform_bans_ai_agents: 13
-- assigned_to_other: 11
-- already_solved: 11
+- excluded_repo: 156
+- aggregator_mirror_or_grant: 131
+- noncash_reward: 30
+- assigned_to_other: 12
+- already_solved: 12
+- platform_bans_ai_agents: 10
 - meta_or_agent_experiment: 2
 
 ## Source coverage
@@ -90,12 +110,12 @@ None.
 - gbdev_bounty: total 0, retrieved 0, complete True
 - funded_label_copycats: total 0, retrieved 0, complete True
 - copycat_open_bounty_label: total 0, retrieved 0, complete True
-- size_bounty_labels: total 8, retrieved 8, complete True
+- size_bounty_labels: total 3, retrieved 3, complete True
 - paid_contributor_program_text: total 9, retrieved 9, complete True
-- generic_bounty_label: total 408, retrieved 300, complete False
-- bounty_dollar_title: total 1771, retrieved 300, complete False
-- bounty_amount_body: total 4865, retrieved 300, complete False
-- opire_reward_comment: total 47, retrieved 47, complete True
+- generic_bounty_label: total 421, retrieved 87, complete False
+- bounty_dollar_title: total 1815, retrieved 296, complete False
+- bounty_amount_body: total 5007, retrieved 300, complete False
+- opire_reward_comment: total 49, retrieved 49, complete True
 
 ## Errors
 
